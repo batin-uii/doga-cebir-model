@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DOĞA-CEBİR-MODEL, 9. sınıf için dört haftalık etkileşimli matematik modülü.">
+<title>DOĞA-CEBİR-MODEL</title>
+<style>
+:root{color-scheme:dark;--bg:#09191f;--bg2:#0d232a;--surface:#123039;--surface2:#183d47;--line:#244c56;--line2:#336670;--ink:#eef8f6;--muted:#a3c0bd;--soft:#cfe3e0;--teal:#27d3c0;--teal2:#6ee6d8;--teal-dark:#129383;--teal-ink:#032420;--teal-tint:#27d3c01f;--amber:#ffb938;--amber-dark:#c4831a;--amber-tint:#ffb93824;--coral:#ff7a6b;--coral-tint:#ff7a6b22;--violet:#a58bff;--violet-tint:#a58bff22;--lime:#8ee06a;--wrong:#ff8f80;--r:18px;--r-sm:12px;--gap:16px;--pad:22px;--dur:.15s;--shadow:inset 0 1px 0 #ffffff0a,0 12px 26px -14px #000c;--shadow-lg:inset 0 1px 0 #ffffff0d,0 30px 60px -28px #000e;--sans:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;--display:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;--label:Bahnschrift,"Segoe UI",system-ui,sans-serif;font:16px/1.6 var(--sans);color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(900px 520px at 85% -10%,#27d3c014,transparent 70%),radial-gradient(700px 480px at -10% 40%,#a58bff0f,transparent 70%),radial-gradient(800px 600px at 100% 100%,#ffb9380c,transparent 70%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22360%22%20height%3D%22360%22%20fill%3D%22none%22%20stroke%3D%22%2327d3c0%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M40%20150a90%2090%200%200%201%2090-90a56%2056%200%200%201%2056%2056a34%2034%200%200%201-34%2034a21%2021%200%200%201-21-21a13%2013%200%200%201%2013-13a8%208%200%200%201%208%208%22%2F%3E%3Cpath%20d%3D%22M40%20150h90V60M130%20116h56M152%20150v-34%22%20stroke-opacity%3D%22.1%22%2F%3E%3Cpath%20d%3D%22M268%2052l9%2016h18l-9%2016%209%2016h-18l-9%2016-9-16h-18l9-16-9-16h18z%22%20stroke%3D%22%23a58bff%22%20stroke-opacity%3D%22.24%22%2F%3E%3Cpath%20d%3D%22M92%20342v-40m0%200-22-26m22%2026%2022-26m-44%200-10-20m10%2020%2010-20m24%200-10-20m10%2020%2010-20%22%20stroke%3D%22%23ffb938%22%20stroke-opacity%3D%22.18%22%2F%3E%3Cg%20fill%3D%22%23cfe3e0%22%20fill-opacity%3D%22.11%22%20stroke%3D%22none%22%20font-family%3D%22Georgia%2Cserif%22%3E%3Ctext%20x%3D%22236%22%20y%3D%22272%22%20font-size%3D%2234%22%3E%CF%86%3C%2Ftext%3E%3Ctext%20x%3D%22196%22%20y%3D%22214%22%20font-size%3D%2215%22%3E1%201%202%203%205%208%2013%3C%2Ftext%3E%3Ctext%20x%3D%2218%22%20y%3D%22232%22%20font-size%3D%2214%22%3Ea%E2%82%99%20%3D%20a%E2%82%99%E2%82%8B%E2%82%81%20%2B%20a%E2%82%99%E2%82%8B%E2%82%82%3C%2Ftext%3E%3Ctext%20x%3D%22250%22%20y%3D%22338%22%20font-size%3D%2214%22%3E3%C2%B74%E2%81%BF%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E") 0 0/360px 360px,var(--bg);background-attachment:fixed}h1,h2,h3,p,figure{margin:0}p+p{margin-top:.65rem}a{color:inherit;text-decoration:none}button,select,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}h1[tabindex]:focus{outline:none}input[type=range],input[type=radio],input[type=checkbox]{accent-color:var(--teal)}strong{color:var(--ink)}
+.skip{position:absolute;left:-999px;top:10px;z-index:60;padding:8px 14px;border-radius:8px;background:var(--teal);color:var(--teal-ink);font-weight:650}.skip:focus{left:12px}
+.shell{min-height:100vh}.content{min-width:0;display:flex;flex-direction:column}#main{flex:1;outline:none}.wrap{width:min(1120px,calc(100% - 64px));margin-inline:auto}
+.brand{display:flex;align-items:center;gap:10px;font:600 .78rem/1.25 var(--label);letter-spacing:.08em;color:var(--ink)}.mark{width:32px;height:32px;flex:none;display:grid;place-items:center;border-radius:9px;background:var(--teal);color:var(--teal-ink)}.mark svg{width:18px}
+.motion-toggle{display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--r-sm);font-size:.84rem;color:var(--soft);transition:border-color var(--dur),background var(--dur)}.motion-toggle:hover{background:var(--surface);border-color:var(--line2)}.motion-toggle[aria-pressed=true]{border-color:var(--amber);color:var(--amber)}.motion-toggle:disabled{opacity:.6;cursor:default}.motion-toggle svg{width:16px;height:16px;flex:none}
+.mtop{display:flex;align-items:center;justify-content:space-between;padding:14px max(20px,calc(50% - 560px));border-bottom:1px solid var(--line);background:#0b2127}body{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:14px;background:var(--teal);color:var(--teal-ink);font-weight:750;box-shadow:0 4px 0 var(--teal-dark);transform:translateY(0);transition:background var(--dur),box-shadow .08s,transform .08s}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--teal-dark)}.btn:hover{background:var(--teal2)}.btn:active{transform:translateY(1px)}.btn.secondary{background:var(--surface2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line2),0 4px 0 #071418}.btn.secondary:active{box-shadow:inset 0 0 0 1px var(--line2),0 1px 0 #071418}.btn.secondary:hover{background:var(--surface2);box-shadow:inset 0 0 0 1px var(--teal)}.btn-lg{min-height:58px;padding:0 32px;border-radius:18px;font-size:1.12rem;box-shadow:0 5px 0 var(--teal-dark),0 20px 34px -18px #000}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:52px;align-items:center;min-height:min(700px,100vh);padding:56px 0 64px}.eyebrow{font:600 .76rem/1.3 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}.hero h1{max-width:11ch;margin:18px 0 22px;font:650 clamp(2.8rem,5vw,4.8rem)/1.02 var(--display);letter-spacing:-.035em;text-wrap:balance}.hero h1 em{font-style:normal;color:var(--teal2);text-decoration:underline wavy var(--amber) 4px;text-underline-offset:10px;text-decoration-skip-ink:none}.hero-lede{max-width:40ch;font-size:1.08rem;color:var(--soft)}.actions{margin-top:34px}
+.scene{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#09191d;box-shadow:var(--shadow-lg)}.scene-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);font:600 .72rem/1 var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.scene-head .axis{font:600 .88rem/1 var(--sans);letter-spacing:0;text-transform:none;color:var(--amber);font-variant-numeric:tabular-nums}.stage{position:relative;aspect-ratio:520/466;cursor:grab;touch-action:pan-y}.stage:active{cursor:grabbing}.stage svg{display:block;width:100%;height:100%}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.stage.has-model .model-art{visibility:hidden}.scene-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-top:1px solid var(--line)}.scene figcaption{font-size:.86rem;color:var(--muted)}.pills{position:relative;display:inline-grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);padding:4px;border:1px solid var(--line);border-radius:99px;background:var(--bg)}.pills::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/var(--n,2));border-radius:99px;background:var(--teal);box-shadow:0 6px 16px -8px #000;transform:translateX(calc(var(--i,0)*100%));transition:transform .28s cubic-bezier(.3,1.3,.5,1)}.pills button{position:relative;z-index:1;min-height:36px;padding:6px 16px;border-radius:99px;font-size:.86rem;font-weight:600;color:var(--muted);white-space:nowrap;transition:color .2s}.pills button:hover{color:var(--ink)}.pills [aria-pressed=true],.pills [aria-selected=true]{color:var(--teal-ink)}.lede+.pills{margin-top:24px}
+.is-first .reveal{animation:reveal .5s cubic-bezier(.2,.7,.2,1) var(--d,0ms) both}@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.num{display:inline-block;animation:pop .5s cubic-bezier(.2,1.7,.45,1) both}@keyframes pop{from{opacity:0;transform:scale(.4) translateY(6px)}to{opacity:1;transform:none}}.chipline b{color:var(--teal2)}.chipline span{padding:5px 12px;border:1px solid var(--line);border-radius:99px;background:var(--bg2);font-size:.82rem;font-weight:600;color:var(--soft)}.chipline span[data-lv=low]{border-color:#ff7a6b66;background:var(--coral-tint)}.chipline span[data-lv=low] b{color:var(--coral)}.chipline span[data-lv=mid] b{color:var(--amber)}.chipline span[data-lv=high]{border-color:#8ee06a66}.chipline span[data-lv=high] b{color:var(--lime)}#main.enter{animation:page-in .2s ease-out both}@keyframes page-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.section{padding:56px 0 64px;border-top:1px solid var(--line)}.section-title{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}.section h2,.lesson h1{font:650 clamp(1.9rem,3.2vw,2.8rem)/1.1 var(--display);letter-spacing:-.025em}.section-title p{margin-top:6px;color:var(--muted)}.progress{min-width:210px;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow);font-size:.88rem;color:var(--muted)}.progress b{color:var(--amber)}.resume{display:inline-block;margin-top:8px;color:var(--teal2);font-weight:600}.resume:hover{text-decoration:underline}
+progress{display:block;width:100%;height:10px;margin-top:8px;appearance:none;-webkit-appearance:none;border:0;border-radius:99px;background:var(--bg);overflow:hidden}progress::-webkit-progress-bar{background:var(--bg)}progress::-webkit-progress-value{background:linear-gradient(90deg,var(--teal),var(--lime) 60%,var(--amber));border-radius:99px}progress::-moz-progress-bar{background:linear-gradient(90deg,var(--teal),var(--lime) 60%,var(--amber));border-radius:99px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}.cards>.card:nth-child(1){--c:var(--teal);--ct:var(--teal-tint)}.cards>.card:nth-child(2){--c:var(--amber);--ct:var(--amber-tint)}.cards>.card:nth-child(3){--c:var(--violet);--ct:var(--violet-tint)}.cards>.card:nth-child(4){--c:var(--coral);--ct:var(--coral-tint)}.card{display:flex;flex-direction:column;overflow:hidden;border:2px solid var(--line);border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow);transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transition:transform var(--dur) ease-out,border-color var(--dur) ease,box-shadow var(--dur) ease}.card:hover{--ty:-4px;border-color:var(--c,var(--teal));box-shadow:0 6px 0 var(--c,var(--teal)),var(--shadow-lg)}.card-art{height:110px;display:grid;place-items:center;border-bottom:2px solid var(--line);background:radial-gradient(circle at 50% 120%,var(--ct,var(--teal-tint)),transparent 70%),repeating-linear-gradient(45deg,transparent 0 10px,#ffffff05 10px 20px),var(--surface2);color:var(--c,var(--teal2))}.card-art svg{width:120px;height:66px}.card-body{display:flex;flex:1;flex-direction:column;gap:6px;padding:18px var(--pad) var(--pad)}.card small{font:600 .72rem/1.3 var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}.card h3{font:750 1.22rem/1.25 var(--display)}.card small{color:var(--c,var(--amber))!important}.card p{margin-top:auto;padding-top:8px;font-size:.9rem;color:var(--muted)}
+.resources{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.resources a{padding:9px 16px;border-radius:var(--r-sm);box-shadow:inset 0 0 0 1px var(--line2);font-weight:600;font-size:.92rem;transition:background var(--dur),box-shadow var(--dur)}.resources a:hover{background:var(--surface2);box-shadow:inset 0 0 0 1px var(--teal)}
+.lesson{padding:48px 0 64px}.lesson h1{margin:10px 0 12px}.lede{max-width:70ch;font-size:1.05rem;color:var(--soft)}.box{margin-top:var(--gap);padding:var(--pad);border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,#ffffff06,transparent 120px),var(--surface);box-shadow:var(--shadow)}.lede+.box{margin-top:28px}.box>h2,.experiment h2,.quiz-head h2{margin-bottom:10px;font:600 1.3rem/1.25 var(--display)}.box>p{color:var(--soft)}
+.experiment{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px}.visual{display:grid;place-items:center;min-height:280px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--bg)}.visual svg{display:block;width:100%;max-height:340px}
+.lab-form{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 18px;align-items:end}.lab-form>h2,.lab-form>p,.lab-form>div,.lab-form>input[type=range]{grid-column:1/-1}.lab-form>h2{margin-bottom:0}.lab-form label{display:grid;gap:6px;font-size:.88rem;color:var(--muted)}.lab-form .visual-lite{border:1px solid var(--line);border-radius:var(--r-sm);background:var(--bg)}.visual-lite svg{display:block;width:100%;max-height:240px}.lab-form .visual-lite:empty,.lab-form>div:empty{display:none}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:12px 0}.controls label{display:inline-flex;align-items:center;gap:8px}.controls label[for=step]{display:flex;width:100%}.controls input[type=range]{flex:1;min-width:60px}input[type=range]{width:100%}output{min-width:2ch;font-weight:700;color:var(--amber);font-variant-numeric:tabular-nums}
+input[type=number],select{min-height:40px;max-width:100%;padding:6px 10px;border:1px solid var(--line2);border-radius:8px;background:var(--bg);color:var(--ink)}input[type=number]:focus,select:focus{border-color:var(--teal)}
+.summary{margin:10px 0;padding:10px 14px;border-left:3px solid var(--teal);border-radius:0 8px 8px 0;background:var(--teal-tint);font-weight:600}.summary:empty{display:none}
+.table-wrap{max-height:260px;overflow:auto;border:1px solid var(--line);border-radius:var(--r-sm)}table{width:100%;border-collapse:collapse;text-align:left;font-size:.93rem;font-variant-numeric:tabular-nums}th,td{padding:7px 10px;border-bottom:1px solid var(--line)}th{position:sticky;top:0;background:var(--surface2);color:var(--soft);font-weight:600}tr.active td{background:var(--teal-tint);font-weight:600}tr.active td:first-child{box-shadow:inset 3px 0 var(--teal)}
+.terms{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.term{padding:3px 9px;border-radius:6px;background:var(--surface2);font-variant-numeric:tabular-nums}.term.recent{box-shadow:inset 0 0 0 1px var(--teal)}.term:last-child{background:var(--amber-tint);color:var(--amber);font-weight:700}
+.quiz-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}.quiz-head h2{margin:0}.quiz-count{padding:4px 11px;border-radius:99px;background:var(--amber-tint);color:var(--amber);font:600 .8rem/1.4 var(--label)}.quiz-note{margin-top:8px;font-size:.92rem;color:var(--muted)}.quiz-score{margin-top:14px}
+.question-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap);margin:18px 0}fieldset{min-width:0;margin:0;padding:0;border:0}.check fieldset{padding:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}#chem-quiz fieldset,#practice-quiz fieldset{margin:16px 0}.check legend{float:left;width:100%;padding:0 0 10px;font-weight:600;line-height:1.45}.question-kind{display:table;margin-bottom:10px;padding:4px 10px;border-radius:99px;background:var(--amber-tint);font:700 .7rem/1.2 var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}.question-kind[data-branch=Fizik]{background:var(--violet-tint);color:var(--violet)}.question-kind[data-branch=Kimya]{background:var(--coral-tint);color:var(--coral)}.question-kind[data-branch=Matematik]{background:var(--teal-tint);color:var(--teal2)}.check fieldset{counter-reset:opt}.check label{counter-increment:opt;clear:both;position:relative;display:flex;align-items:center;gap:12px;margin:8px 0;padding:11px 14px 11px 12px;border:2px solid var(--line);border-radius:var(--r-sm);background:var(--surface);box-shadow:0 3px 0 #071418;cursor:pointer;font-weight:600;transition:border-color var(--dur),background var(--dur),transform .08s,box-shadow .08s}.check label::before{content:counter(opt,upper-alpha);flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--surface2);color:var(--soft);font:750 .82rem/1 var(--label)}.check label input{position:absolute;opacity:0;pointer-events:none}.check label:has(input:focus-visible){outline:2px solid var(--amber);outline-offset:2px}.check label:active{transform:translateY(2px);box-shadow:0 1px 0 #071418}.check label:has(input:checked)::before{background:var(--teal);color:var(--teal-ink)}.check label:has(input:disabled){cursor:default}.check fieldset label[data-mark=right][data-mark]{border-color:var(--lime);background:#8ee06a1f;box-shadow:0 3px 0 #4f8f36}.check fieldset label[data-mark=right][data-mark]::before{background:var(--lime);color:#0d2408}.check fieldset label[data-mark=wrong][data-mark]{border-color:var(--coral);background:var(--coral-tint);box-shadow:0 3px 0 #a84638}.check fieldset label[data-mark=wrong][data-mark]::before{background:var(--coral);color:#2a0b07}.check label:hover{border-color:var(--line2);background:var(--surface2)}.check label:has(input:checked){border-color:var(--teal);background:var(--teal-tint);box-shadow:0 3px 0 var(--teal-dark)}
+.feedback{margin:10px 0 0;font-size:.92rem;color:var(--teal2)}#practice-feedback,#chem-feedback{padding:12px 14px 12px 44px;border-radius:var(--r-sm);background:var(--teal-tint);color:var(--ink);position:relative}#practice-feedback::before,#chem-feedback::before{content:"✓";position:absolute;left:12px;top:10px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--teal);color:var(--teal-ink);font-weight:800;font-size:.8rem}#practice-feedback[data-wrong]{background:var(--coral-tint)}#practice-feedback[data-wrong]::before{content:"!";background:var(--coral)}.feedback[data-wrong]{color:var(--wrong)}.feedback:empty{display:none}.result-tools{display:flex;flex-wrap:wrap;gap:10px}#quiz-result{font-weight:600}
+.chipline{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.chipline .btn{min-height:38px;padding:0 14px;font-size:.88rem}
+details{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--bg2)}details details{background:var(--surface)}summary{cursor:pointer;font-weight:650;color:var(--ink)}summary::marker{color:var(--teal)}details[open]>summary{margin-bottom:8px}.formula{font-size:1.1rem;color:var(--teal2)}
+.rubric label{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line)}.rubric h2+label{border-top:0}
+.prevnext{display:flex;justify-content:space-between;gap:12px;margin-top:28px}
+.foot{padding:22px 0;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+@media(max-width:1180px){.hero{gap:32px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.wrap{width:calc(100% - 40px)}.hero{grid-template-columns:1fr;gap:28px;min-height:0;padding:36px 0 44px}.hero h1{max-width:13ch}.experiment{grid-template-columns:1fr}.lab-form{grid-template-columns:1fr 1fr}.question-grid{grid-template-columns:1fr}.lesson{padding-top:32px}}
+.dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:2px;position:fixed;left:max(12px,calc(50% - 260px));right:max(12px,calc(50% - 260px));bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;padding:6px;border:1px solid var(--line2);border-radius:99px;background:#102a30f2;box-shadow:0 18px 40px -12px #000d,inset 0 1px 0 #ffffff0f;backdrop-filter:blur(12px)}.dock a,.dock button{border-radius:99px!important}.dock .dock-cta,.dock .dock-cta[aria-current]{background:none;color:var(--ink)}.dock .orb{display:grid;place-items:center;width:54px;height:54px;margin-top:-30px;border:4px solid var(--bg);border-radius:50%;background:var(--teal);color:var(--teal-ink);box-shadow:0 10px 22px -8px #000;transition:transform var(--dur)}.dock .orb svg{width:24px;height:24px}.dock .dock-cta:active .orb{transform:scale(.94)}.dock .dock-cta[aria-current] .orb{background:var(--amber);box-shadow:0 0 0 3px var(--amber-tint),0 10px 22px -8px #000}.dock a,.dock button{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:52px;justify-content:center;padding:4px 2px;border-radius:10px;font-size:.7rem;font-weight:600;color:var(--muted);transition:background var(--dur),color var(--dur)}.dock svg{width:20px;height:20px}.dock [aria-current],.dock [data-active]{background:var(--teal-tint);color:var(--teal2)}.dock a:hover,.dock button:hover{color:var(--ink)}.dock [aria-expanded=true]{color:var(--ink);background:var(--surface2)}
+.more{display:block;position:fixed;left:max(12px,calc(50% - 240px));right:max(12px,calc(50% - 240px));bottom:calc(88px + env(safe-area-inset-bottom));border-radius:22px!important;z-index:41;padding:10px;border:1px solid var(--line2);border-radius:16px;background:var(--surface);box-shadow:0 -16px 40px -10px #000c}.more[hidden]{display:none}.more p{margin:6px 10px 4px;font:600 .68rem/1 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}.more a{display:block;padding:11px 12px;border-radius:9px;color:var(--soft)}.more a[aria-current]{background:var(--teal-tint);color:var(--teal2);font-weight:600}.more .motion-toggle{width:100%;margin-top:8px}
+@media(max-width:560px){:root{--pad:16px}.wrap{width:calc(100% - 28px)}.hero h1{font-size:clamp(2.35rem,11vw,3.1rem)}.btn-lg{width:100%}.scene-foot{flex-direction:column;align-items:stretch}.pills{display:grid}.pills button{padding:6px 4px}.section{padding:40px 0 48px}.section-title{flex-direction:column;align-items:stretch}.cards{gap:10px}.card-art{height:72px}.card-art svg{height:50px}.card-body{padding:12px 14px 14px}.card h3{font-size:1.02rem}.lab-form{grid-template-columns:1fr}.rubric label{grid-template-columns:1fr}.check fieldset{padding:14px}.visual{min-height:220px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+html.motion-off *,html.motion-off *::before,html.motion-off *::after{animation:none!important;transition:none!important}
+</style>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="mtop"><a class="brand" href="#giris"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20C6 12 12 6 20 4c0 8-2 14-10 14H6m3-3 5-5"/></svg></span>DOĞA-CEBİR-MODEL</a></header>
+<div class="shell">
+<div class="content"><main id="main" tabindex="-1"></main><footer class="foot"><div class="wrap">DOĞA-CEBİR-MODEL · 9. sınıf matematik</div></footer></div>
+</div>
+<nav class="dock" aria-label="Hızlı menü"><a href="#giris"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Giriş</a><a href="#rota" data-week><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Haftalar</a><a href="#pekiştirme" class="dock-cta"><span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>Quiz</a><a href="#kimya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 14h9"/></svg>Kimya</a><button type="button" class="more-btn" aria-expanded="false" aria-controls="more"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>Daha fazla</button></nav>
+<div class="more" id="more" hidden><p>Haftalar</p><a href="#hafta-1">1. hafta · Fibonacci ve kozalak</a><a href="#hafta-2">2. hafta · Ağaç dallanması</a><a href="#hafta-3">3. hafta · Koch kar kristali</a><a href="#hafta-4">4. hafta · Altın oran</a><p>Diğer</p><a href="#fizik">Fizik laboratuvarı</a><a href="#rubrik">Rubrik</a><button type="button" class="motion-toggle" data-motion aria-pressed="false"></button></div>
+<script>
+"use strict";
+const lessons = [
+  {title:"Doğanın ilksel dizisi", topic:"Fibonacci ve kozalak", tone:"#45306f", goal:"Sayı örüntülerini incele, kuralı sözle ve cebirle ifade et.", observe:"Bir çam kozalağında sağa ve sola kıvrılan spiralleri ayrı renklerle işaretleyip say. 5 ve 8 ya da 8 ve 13 gibi örnek çiftleri karşılaştır.", lab:"Fibonacci dizisini üret", min:3,max:15,start:8,unit:"Terim sayısı",
+    questions:[["1, 1, 2, 3, 5, 8, 13 dizisinde sıradaki terim kaçtır?",["18","21","26"],1,"8 + 13 = 21."],["Kozalağın sağa dönen 21 spirali varsa Fibonacci örüntüsüne göre diğer yönde kaç spiral olabilir?",["13 veya 34","20 veya 22","10 veya 42"],0,"21’in Fibonacci dizisindeki komşuları 13 ve 34’tür."]]},
+  {title:"Büyümenin eklemli dili",topic:"Ağaç dallanması",tone:"#293971",goal:"Doğrusal ve doğrusal olmayan değişimi adım–sonuç tablosuyla karşılaştır.",observe:"Bir dalın her adımda ikiye ayrıldığını varsay. Adımları çiz ve her çizimde yalnızca uç dalları say.",lab:"Dallanmayı doğrusal modelle karşılaştır",min:0,max:6,start:4,unit:"Adım",
+    questions:[["1, 2, 4, 8, 16 dizisini n = 0’dan başlayarak hangi kural üretir?",["2n","2ⁿ","n + 1"],1,"Her adımda uç dal sayısı iki katına çıkar."],["Doğrusal modelde eşit adımlarda hangi özellik görülür?",["Eşit miktarda değişim","Her zaman azalma","Sabit çarpanla büyüme"],0,"Doğrusal modelin ardışık değerleri arasındaki fark sabittir."]]},
+  {title:"Sonsuz geometri ve cebir",topic:"Koch kar kristali",tone:"#502a60",goal:"Adım ve kenar sayısı arasındaki ilişkiyi fonksiyon olarak ifade et.",observe:"Eşkenar üçgen çiz. Her kenarın orta üçte birini dışa bakan küçük bir üçgenin iki kenarıyla değiştir. Her eski kenar dört parçaya dönüşür.",lab:"Kar kristalinin kenarlarını say",min:0,max:4,start:0,unit:"Adım",
+    questions:[["Koch kar kristalinde 3. adımda kaç kenar vardır?",["96","192","256"],1,"3 · 4³ = 192."],["f(n) = 3·4ⁿ kuralına göre 4. adımda kaç kenar vardır?",["768","576","1024"],0,"192 · 4 = 768."]]},
+  {title:"Doğanın oranı",topic:"Fibonacci ve altın oran",tone:"#68394c",goal:"Ardışık terimlerin oranlarını hesapla ve altın oranın denklemini kur.",observe:"Fibonacci dizisinde her terimi bir önceki terime böl. Oranların hangi sayının çevresinde toplandığını tahmin et.",lab:"Oran nereye yaklaşıyor?",min:3,max:15,start:12,unit:"Terim sayısı",
+    questions:[["Ardışık Fibonacci terimlerinin oranı hangi değere yaklaşır?",["1,414","1,618","2"],1,"Pozitif kök φ = (1 + √5) / 2 ≈ 1,618."],["x / 1 = 1 / (x − 1) orantısından hangi denklem elde edilir?",["x² − x − 1 = 0","x² + x − 1 = 0","x² − 1 = 0"],0,"İçler dışlar çarpımından x(x − 1) = 1 gelir."]]}
+];
+const physics = {
+  hareket:{name:"Düzgün hareket",rule:"x(t) = 10 + 15t",fn:t=>10+15*t,type:"Doğrusal",why:"Birinci fark +15 ve sabittir."},
+  dusme:{name:"Serbest düşme",rule:"h(t) = 5t²",fn:t=>5*t*t,type:"İkinci dereceden",why:"Birinci fark değişir. İkinci fark +10 ve sabittir."},
+  yay:{name:"Hooke yasası",rule:"F(x) = 4x",fn:x=>4*x,type:"Doğrusal",why:"Birinci fark +4 ve sabittir. Grafik başlangıç noktasından geçer."},
+  elektrik:{name:"Ohm yasası",rule:"V(I) = 3I",fn:i=>3*i,type:"Doğrusal",why:"Direnç sabitken gerilim akımla doğru orantılıdır."},
+  bozunma:{name:"Radyoaktif bozunma",rule:"N(n) = 64 · (½)ⁿ",fn:n=>64*.5**n,type:"Üstel",why:"Her adımda önceki değerin yarısı kalır. Oran 0,5’tir."},
+  isik:{name:"Işık şiddeti",rule:"I(d) = 36 / d²",fn:d=>36/d**2,type:"Ters kare",why:"Uzaklık iki katına çıktığında şiddet dörtte bire iner.",first:1}
+};
+const physicsQuiz = [
+  ["h(t) = 5t² modelinde 3 saniyede kaç metre düşülür?",["15 m","45 m","30 m"],1,"5 · 3² = 45 m."],
+  ["x(t) = 20t + 10 modelinde başlangıç konumu ve hız nedir?",["10 m ve 20 m/s","20 m ve 10 m/s","30 m ve 0 m/s"],0,"t = 0 için konum 10 m’dir. Her saniye konum 20 m artar."]
+];
+const extraQuestions = [
+  [
+    ["İlk 10 terimi ürettiğinde son iki terimin oranı hangisidir?",["34/21","55/34","89/55","55/21"],1,"9. terim 34, 10. terim 55’tir. Son terimi önceki terime böl.","Tablo okuma"],
+    ["1, 1, 2, 3, 5, 8, □, 21 dizisinde eksik terim kaçtır?",["11","12","13","16"],2,"Beşinci ve altıncı terimleri topla: 5 + 8 = 13.","Hesaplama"],
+    ["a₈ = 21 ve a₉ = 34 veriliyor. a₁₁ kaçtır?",["55","76","89","110"],2,"Önce a₁₀ = 21 + 34 = 55. Ardından a₁₁ = 34 + 55 = 89.","İki adımlı işlem"],
+    ["aₙ = aₙ₋₁ + aₙ₋₂ kuralıyla bütün diziyi belirlemek için hangi bilgi gerekir?",["Bir başlangıç terimi","İki başlangıç terimi","Son terim","Terimlerin ortak oranı"],1,"Her yeni terim iki önceki değere bağlıdır. Başlangıçta iki değeri bilmeliyiz.","Akıl yürütme"],
+    ["Bir grup 8 sağ, 13 sol spiral sayarsa iki yöndeki sayılar arasındaki fark kaçtır?",["3","5","8","21"],1,"13 − 8 = 5. Bu sayı da dizide 8’den önce gelir.","Gözlem"],
+    ["Bu kozalağın spiral sayıları 7 ve 11 çıktı. En uygun yorum hangisi?",["Ölçümü kaydet ve tekrar sayarak kontrol et","Sonucu 8 ve 13 olarak değiştir","Kozalağı doğrudan hatalı say","Bütün kozalaklar 7 ve 11 spirallidir"],0,"Modeli gözlemle karşılaştırırken sayımı kontrol eder ve gerçek ölçümü kaydederiz.","Bilimsel yorum"]
+  ],
+  [
+    ["5. adımda 2ⁿ ile 2n + 1 modelleri kaç verir?",["16 ve 11","32 ve 10","32 ve 11","64 ve 13"],2,"2⁵ = 32 ve 2 · 5 + 1 = 11.","Hesaplama"],
+    ["2ⁿ modeli 2. adımdan 4. adıma kaç katına çıkar?",["2","4","8","12"],1,"4. adımda 16, 2. adımda 4 uç dal vardır. 16/4 = 4.","Oran"],
+    ["0 ve 1. adımları da hesaba katarsak 2ⁿ ilk kez hangi adımda 2n + 1’i geçer?",["0","1","2","3"],3,"İlk üç çift 1–1, 2–3 ve 4–5’tir. Üçüncü adımda 8 > 7.","Grafik okuma"],
+    ["Bir ağaç modelinin 0. adımında 3 uç dal var. Her adımda uçlar ikiye ayrılırsa kural hangisi olur?",["2n + 3","3 · 2ⁿ","2 · 3ⁿ","3n + 2"],1,"3 başlangıç sayısıdır. Her adımda sayı 2 ile çarpılır.","Model kurma"],
+    ["Gözlenen dal sayıları 5, 8, 11, 14. Model hangisidir? İlk sayıyı n = 0 kabul et.",["5 · 3ⁿ","3n + 5","5n + 3","2ⁿ + 4"],1,"Başlangıç 5, her adımda artış 3’tür.","Tablo okuma"],
+    ["Her uç dal iki yeni uca dönüşüyor. Bir adımda 24 uç varsa iki adım sonra kaç uç olur?",["48","72","84","96"],3,"24 → 48 → 96. İki adım çarpanı 2² = 4’tür.","Uygulama"]
+  ],
+  [
+    ["0. adımdaki üçgenle 2. adımdaki kristalin kenar sayısı oranı nedir? 2. adımı 0. adıma böl.",["4","8","12","16"],3,"48 / 3 = 16. Her adım sayıyı 4 ile çarpar.","Oran"],
+    ["2. adımdan 3. adıma kaç yeni kenar eklenir?",["48","96","144","192"],2,"Kenar sayısı 48’den 192’ye çıkar. Fark 144’tür.","Hesaplama"],
+    ["Başlangıç kenarı 9 birimse 2. adımdaki tek bir kenar kaç birimdir?",["1","2","3","9"],0,"Her adımda tek kenarın uzunluğu üçte bire iner: 9 → 3 → 1.","Geometri"],
+    ["0. adım üçgeninin her kenarı 9 birimse 1. adımın çevresi kaç birimdir?",["27","30","36","48"],2,"İlk adımda 12 kenar vardır ve her kenar 3 birimdir. 12 · 3 = 36.","Çevre"],
+    ["Kaydırıcı 0–4 arasındayken hangi sayı bu modelin sonuçları arasında bulunmaz?",["3","48","96","768"],2,"Kenar sayıları sırasıyla 3, 12, 48, 192 ve 768’dir.","Fonksiyon"],
+    ["Bir öğrenci kenar sayısı için 3 + 4n yazıyor. Hangi gözlem kuralı hemen çürütür?",["0. adımda 3 kenar vardır","1. adımda 12 kenar vardır","Adım numarası 0 olabilir","Başlangıç şekli üçgendir"],1,"3 + 4 · 1 = 7 olur. Modelin 1. adımında 12 kenar vardır.","Hata analizi"]
+  ],
+  [
+    ["Hangisi 1,618’e daha yakındır?",["8/5","13/8","21/13","34/21"],3,"34/21 ≈ 1,6190 ile fark yaklaşık 0,0010’dır.","Oran karşılaştırma"],
+    ["21/13 ile 34/21 için doğru ifade hangisidir?",["İkisi de φ’den küçük","İkisi de φ’den büyük","İlki φ’den küçük, ikincisi büyük","İlki φ’den büyük, ikincisi küçük"],2,"21/13 ≈ 1,6154 ve 34/21 ≈ 1,6190.","Grafik okuma"],
+    ["Altın oran φ için φ² hangi ifadeye eşittir?",["φ − 1","φ + 1","2φ","1/φ"],1,"φ² − φ − 1 = 0 denkleminde φ ve 1’i sağ tarafa taşı.","Cebir"],
+    ["Uzun kenar 16,18 cm, kısa kenar 10 cm. Uzun kenarın kısa kenara oranı kaçtır?",["0,618","1,618","2,618","6,18"],1,"16,18 / 10 = 1,618.","Uygulama"],
+    ["x² − x − 1 = 0 denkleminin negatif kökü yaklaşık kaçtır?",["−1,618","−1","−0,618","0,618"],2,"Negatif kök (1 − √5) / 2 ≈ −0,618’dir.","Denklem çözme"],
+    ["Grafikte ardışık oranlar nasıl davranır?",["Her adımda artar","Her adımda azalır","φ’nin iki yanında giderek yaklaşır","İkinci adımdan sonra sabit kalır"],2,"Oranlar φ’nin altına ve üstüne sırayla düşer ve yaklaşır.","Grafik yorumlama"]
+  ]
+];
+const extraPhysics = [
+  ["x(t) = 10 + 15t modelinde 2. ve 5. saniyeler arasındaki yer değiştirme kaç metredir?",["30","45","55","85"],1,"x(5) − x(2) = 85 − 40 = 45 m.","Düzgün hareket"],
+  ["h(t) = 5t² için t sırasıyla 0, 1, 2 ve 3 iken birinci farklar 5, 15, 25’tir. İkinci fark kaçtır?",["5","10","15","25"],1,"15 − 5 = 10 ve 25 − 15 = 10.","Fark tablosu"],
+  ["F(x) = 4x modelinde x = 3 m ise kuvvet kaç newtondur?",["7","10","12","16"],2,"F(3) = 4 · 3 = 12 N.","Hooke yasası"],
+  ["R = 3 Ω sabitken gerilim 12 V ise akım kaç amperdir?",["3","4","9","36"],1,"V = I·R olduğundan I = 12/3 = 4 A.","Ohm yasası"],
+  ["N(n) = 64 · (½)ⁿ modelinde 3 adım sonra kalan miktar kaçtır?",["4","8","16","32"],1,"64 → 32 → 16 → 8.","Üstel azalma"],
+  ["I(d) = 36/d² modelinde uzaklık 3’ten 6’ya çıkarsa ışık şiddeti nasıl değişir?",["4’ten 1’e iner","12’den 6’ya iner","4’ten 2’ye iner","1’den 4’e çıkar"],0,"I(3) = 4 ve I(6) = 1. Uzaklık iki katına çıkınca şiddet dörtte bire iner.","Ters kare"],
+  ["Bir tabloda ardışık değerler 3, 6, 12, 24. Türü belirlemek için hangi özelliğe bakarsın?",["Sabit ikinci fark","Sabit +3 fark","Sabit 2 oranı","Sabit başlangıç"],2,"Her değer kendinden öncekine bölündüğünde 2 bulunur. Model üsteldir.","Model tanıma"],
+  ["Yalnızca gözlenen t ≥ 0 adımlarını kullanıyorsak 1/t² modelinde hangi adım tanım kümesine girmez?",["0","1","2","3"],0,"t = 0 için payda sıfır olur. İfade tanımsızdır.","Tanım kümesi"]
+];
+lessons.forEach((lesson,i)=>lesson.questions.push(...extraQuestions[i]));
+physicsQuiz.push(...extraPhysics);
+const main = document.querySelector("#main");
+const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+let state = {done:[],last:"",answers:{},rubric:{}};
+try {const saved=JSON.parse(localStorage.getItem("doga-cebir-v1")); if(saved?.done && saved.answers && saved.rubric) state=saved;} catch {}
+function save(){try{localStorage.setItem("doga-cebir-v1",JSON.stringify(state));}catch{}}
+const number = (n,d=4) => n.toLocaleString("tr-TR",{maximumFractionDigits:d});
+const ticks = (length) => Array.from({length},(_,i)=>i);
+const phi = (1+Math.sqrt(5))/2;
+function fib(n){const values=[1,1];while(values.length<n) values.push(values.at(-1)+values.at(-2));return values.slice(0,n);}
+function svg(body,label,view="0 0 420 280"){return '<svg viewBox="'+view+'" role="img" aria-label="'+label+'" xmlns="http://www.w3.org/2000/svg">'+body+"</svg>";}
+function spirals(a,b){
+  return ticks(a).map(i=>coil(i,a,1,"#4fd3c5")).join("")+ticks(b).map(i=>coil(i,b,-1,"#e3a945")).join("");
+}
+function coil(i,count,direction,color){
+  const points=ticks(31).map(j=>{const r=12+j*3,ang=2*Math.PI*i/count+direction*j*.063;return (210+Math.cos(ang)*r).toFixed(1)+","+(137+Math.sin(ang)*r).toFixed(1);});
+  return '<polyline points="'+points.join(" ")+'" fill="none" stroke="'+color+'" stroke-width="1.6" opacity=".78"/>';
+}
+const demos=[
+  ["Spiral","Ayçiçeği · altın açıyla dizilim","137,5°"],
+  ["Dallanma","Ağaç modeli · 16 uç dal","2⁴ = 16"],
+  ["Kar kristali","Koch kristali · 192 kenar","3 · 4³ = 192"]
+];
+function heroArt(mode=0){
+  const seeds=ticks(385).map(i=>{
+    const angle=i*2.399963,r=11.6*Math.sqrt(i),x=260+r*Math.cos(angle),y=235+.88*r*Math.sin(angle);
+    const fill=["#8fe3d8","#2ec4b6","#e3a945","#c8dcd9"][i%4];
+    return '<ellipse cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" rx="'+(2.3+i/160)+'" ry="2.1" fill="'+fill+'" opacity="'+(.45+i/850)+'" transform="rotate('+(angle*180/Math.PI)+' '+x.toFixed(1)+' '+y.toFixed(1)+')"/>';
+  }).join("");
+  const drawing=mode===0?'<g class="model-art">'+seeds+'</g>':
+    '<g class="model-art" transform="translate(-8 55) scale(1.275)">'+(mode===1?tree(4):koch(3))+'</g>';
+  return svg('<defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#2f5a63" opacity=".45"/></pattern><radialGradient id="floor" cx="50%" cy="54%" r="55%"><stop stop-color="#163840"/><stop offset="1" stop-color="#09191d"/></radialGradient></defs><rect width="520" height="466" fill="url(#floor)"/><rect width="520" height="466" fill="url(#grid)"/><g fill="none" stroke="#3c6d76" opacity=".7"><ellipse cx="260" cy="400" rx="170" ry="26"/><circle cx="260" cy="235" r="196" stroke-dasharray="2 8"/><path d="M40 235h440M260 24v420" stroke-dasharray="3 7" opacity=".6"/></g>'+drawing,demos[mode][1],"0 0 520 466");
+}
+let demoMode=0;
+function drawDemo(mode){
+  const scene=main.querySelector(".scene");
+  if(!scene)return;
+  demoMode=mode;
+  const stage=scene.querySelector(".stage");
+  stage.classList.remove("has-model");
+  stage.innerHTML=heroArt(mode);
+  scene.querySelector(".axis").textContent=demos[mode][2];
+  scene.querySelector("figcaption").textContent=demos[mode][1];
+  scene.querySelector(".pills").style.setProperty("--i",mode);
+  scene.querySelectorAll("[data-demo]").forEach(button=>button.setAttribute("aria-pressed",String(Number(button.dataset.demo)===mode)));
+  mountModel(stage,mode);
+}
+function tree(n){
+  let nodes=[{x:210,y:236,angle:0}];
+  let lines='<path d="M210 267V236" stroke="#4fb3a8" stroke-width="5"/>';
+  for(let i=0;i<n;i++){
+    nodes=nodes.flatMap(({x,y,angle})=>[-1,1].map(direction=>{
+      const a=angle+direction*(i===0?.58:.28), length=90*.67**i;
+      const nx=x+Math.sin(a)*length,ny=y-Math.cos(a)*length;
+      lines+='<path d="M'+x+' '+y+'L'+nx+' '+ny+'" stroke="'+(i===n-1?"#8fe3d8":"#4fb3a8")+'" stroke-width="'+Math.max(1,4-i*.55)+'"/>';
+      return {x:nx,y:ny,angle:a};
+    }));
+  }
+  return lines+nodes.map(({x,y})=>'<circle cx="'+x+'" cy="'+y+'" r="'+(n>4?2.1:3.5)+'" fill="#e3a945"/>').join("");
+}
+function kochPoints(n){
+  let points=[[210,24],[315,205],[105,205]];
+  for(let step=0;step<n;step++){
+    points=points.flatMap(([x,y],i)=>{
+      const [tx,ty]=points[(i+1)%points.length],dx=(tx-x)/3,dy=(ty-y)/3;
+      return [[x,y],[x+dx,y+dy],[x+1.5*dx+Math.sqrt(3)*dy/2,y+1.5*dy-Math.sqrt(3)*dx/2],[x+2*dx,y+2*dy]];
+    });
+  }
+  return points;
+}
+function koch(n){
+  return '<polygon points="'+kochPoints(n).map(p=>p.join(",")).join(" ")+'" fill="#2ec4b622" stroke="#63d9cc" stroke-width="2" stroke-linejoin="round"/>';
+}
+function specimenGeometry(mode){
+  if(mode===0){
+    return {points:ticks(360).map(i=>{
+      const a=i*2.399963,r=8.2*Math.sqrt(i);
+      return [r*Math.cos(a),r*Math.sin(a),42-65*(r/156)**2,["#8fe3d8","#2ec4b6","#e3a945","#c8dcd9"][i%4]];
+    }),lines:[]};
+  }
+  if(mode===1){
+    const points=[],lines=[];
+    function branch(origin,azimuth,angle,length,depth){
+      const [x,y,z]=origin;
+      const end=[x+Math.cos(azimuth)*Math.sin(angle)*length,y-Math.cos(angle)*length,z+Math.sin(azimuth)*Math.sin(angle)*length];
+      lines.push([origin,end,depth>1?"#4fb3a8":"#8fe3d8",Math.max(1,depth*1.16)]);
+      if(depth===0){points.push([...end,"#e3a945"]);return;}
+      branch(end,azimuth-.72,angle+.38,length*.69,depth-1);
+      branch(end,azimuth+2.06,angle+.38,length*.69,depth-1);
+    }
+    branch([0,144,0],0,0,110,4);
+    return {points,lines};
+  }
+  const outline=kochPoints(3),lines=[];
+  for(const z of [-18,18]){
+    outline.forEach(([x,y],i)=>{
+      const [nextX,nextY]=outline[(i+1)%outline.length];
+      const a=[(x-210)*1.32,(y-145)*1.32,z],b=[(nextX-210)*1.32,(nextY-145)*1.32,z];
+      lines.push([a,b,z>0?"#8fe3d8":"#2b8f86",2.3]);
+      if(z>0&&i%4===0)lines.push([a,[a[0],a[1],-18],"#e3a945",1]);
+    });
+  }
+  return {points:[],lines};
+}
+function projectModel(point,pitch,yaw,roll=0){
+  let [x,y,z]=point;
+  if(roll){const c=Math.cos(roll),s=Math.sin(roll);[x,y]=[x*c-y*s,x*s+y*c];}
+  const horizontal=x*Math.cos(yaw)+z*Math.sin(yaw);
+  const depth=z*Math.cos(yaw)-x*Math.sin(yaw);
+  const vertical=y*Math.cos(pitch)-depth*Math.sin(pitch);
+  const distance=y*Math.sin(pitch)+depth*Math.cos(pitch);
+  const scale=540/(540-distance);
+  return {x:260+horizontal*scale,y:235+vertical*scale,z:distance,scale};
+}
+const MOTION_KEY="doga-cebir-motion";
+let motionPaused=false;
+try{motionPaused=localStorage.getItem(MOTION_KEY)==="off";}catch{}
+const motionOff=()=>reduced.matches||motionPaused;
+let stopModel=()=>{},wakeModel=()=>{};
+function mountModel(stage,mode){
+  stopModel();
+  const canvas=document.createElement("canvas");
+  canvas.width=780;
+  canvas.height=699;
+  canvas.setAttribute("aria-hidden","true");
+  const ctx=canvas.getContext("2d");
+  if(!ctx)return;
+  stage.append(canvas);
+  stage.classList.add("has-model");
+  const geometry=specimenGeometry(mode);
+  const spinsInPlane=mode!==1;
+  let frame=0,last=0,spin=0,dragYaw=0,dragPitch=0,drag=null;
+  function draw(){
+    const pitch=(spinsInPlane?.42:.16)+dragPitch;
+    const yaw=(spinsInPlane?-.32:-.25+spin)+dragYaw;
+    const roll=spinsInPlane?spin:0;
+    ctx.setTransform(1.5,0,0,1.5,0,0);
+    ctx.clearRect(0,0,520,466);
+    const segments=geometry.lines.map(([a,b,color,width])=>({
+      a:projectModel(a,pitch,yaw,roll),b:projectModel(b,pitch,yaw,roll),color,width
+    })).sort((a,b)=>a.a.z+a.b.z-b.a.z-b.b.z);
+    ctx.lineCap="round";
+    for(const {a,b,color,width} of segments){
+      ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);
+      ctx.strokeStyle=color;ctx.lineWidth=width*a.scale;ctx.stroke();
+    }
+    const points=geometry.points.map(p=>({...projectModel(p,pitch,yaw,roll),color:p[3]})).sort((a,b)=>a.z-b.z);
+    for(const p of points){
+      ctx.beginPath();ctx.ellipse(p.x,p.y,p.scale*3.55,p.scale*2.18,p.x*.041,0,Math.PI*2);
+      ctx.fillStyle=p.color;ctx.fill();
+    }
+  }
+  function loop(time){
+    if(last)spin+=Math.min(time-last,50)*(spinsInPlane?.00013:.00019);
+    last=time;
+    draw();
+    if(motionOff()){frame=0;last=0;return;}
+    frame=requestAnimationFrame(loop);
+  }
+  function down(event){drag={x:event.clientX,y:event.clientY,yaw:dragYaw,pitch:dragPitch};stage.setPointerCapture?.(event.pointerId);}
+  function move(event){
+    if(!drag)return;
+    const width=stage.clientWidth||520;
+    dragYaw=drag.yaw+(event.clientX-drag.x)/width*2.4;
+    dragPitch=Math.max(-.6,Math.min(.6,drag.pitch+(event.clientY-drag.y)/width*1.6));
+    if(!frame)draw();
+  }
+  function up(){drag=null;}
+  stage.addEventListener("pointerdown",down);
+  stage.addEventListener("pointermove",move);
+  stage.addEventListener("pointerup",up);
+  stage.addEventListener("pointercancel",up);
+  draw();
+  wakeModel=()=>{if(!frame&&!motionOff())frame=requestAnimationFrame(loop);};
+  wakeModel();
+  stopModel=()=>{
+    cancelAnimationFrame(frame);frame=0;
+    stage.removeEventListener("pointerdown",down);
+    stage.removeEventListener("pointermove",move);
+    stage.removeEventListener("pointerup",up);
+    stage.removeEventListener("pointercancel",up);
+    wakeModel=()=>{};
+  };
+}
+function chart(series,reference){
+  const count=series[0].values.length, max=Math.max(...series.flatMap(s=>s.values),reference??0,1);
+  const x=i=>53+i*334/Math.max(1,count-1), y=v=>229-v/max*178;
+  const grid=ticks(5).map(i=>'<path d="M53 '+y(max*i/4)+'H391" stroke="#2f5a63" opacity=".8"/><text x="45" y="'+(y(max*i/4)+4)+'" text-anchor="end">'+number(max*i/4,2)+'</text>').join("");
+  const labels=ticks(count).filter(i=>count<8||i%2===0||i===count-1).map(i=>'<text x="'+x(i)+'" y="251" text-anchor="middle">'+(i+(series[0].start??0))+"</text>").join("");
+  const limit=reference?'<path d="M53 '+y(reference)+'H391" stroke="#e3a945" stroke-dasharray="5 4"/><text x="391" y="'+(y(reference)-6)+'" text-anchor="end" fill="#e3a945">φ ≈ 1,618</text>':"";
+  const paths=series.map(({values,color})=>'<polyline fill="none" stroke="'+color+'" stroke-width="2.5" points="'+values.map((v,i)=>x(i)+","+y(v)).join(" ")+'"/>'+values.map((v,i)=>'<circle fill="'+color+'" cx="'+x(i)+'" cy="'+y(v)+'" r="3"/>').join("")).join("");
+  return svg('<g fill="#c8dcd9" font-size="11">'+grid+labels+limit+'<path d="M53 46V229H391" stroke="#6f9a9f" fill="none"/>'+paths+"</g>","Adım ve model değerleri grafiği");
+}
+const cardArt=[
+  '<path d="M52 33c0-7 16-10 17 1 2 14-23 20-35 10-14-14 1-33 20-33s38 10 38 25" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="52" cy="33" r="2" fill="currentColor"/>',
+  '<path d="M55 56V36m0 0L34 23m21 13 21-13M34 23l-12-12m12 12V8m42 15V8m0 15 12-12" fill="none" stroke="currentColor" stroke-width="2"/>',
+  '<path d="M55 5l8 14 16-1-2 16 14 8-14 8 2 16-16-2-8 14-8-14-16 2 2-16-14-8 14-8-2-16 16 1Z" transform="translate(11 -1) scale(.8)" fill="none" stroke="currentColor" stroke-width="2"/>',
+  '<path d="M18 50V11h20v39H18m20-39h56v39H38m0 0c0-22 16-39 38-39" fill="none" stroke="currentColor" stroke-width="2"/>'
+];
+const routeNames={"hafta-1":"1. hafta","hafta-2":"2. hafta","hafta-3":"3. hafta","hafta-4":"4. hafta",fizik:"Fizik laboratuvarı",rubrik:"Rubrik"};
+function home(){
+  const done=state.done.filter(v=>typeof v==="number").length;
+  const controls=demos.map(([name],i)=>'<button type="button" data-demo="'+i+'" aria-pressed="'+(i===demoMode)+'">'+name+'</button>').join("");
+  const resume=routeNames[state.last]?'<a class="resume" href="#'+state.last+'">Kaldığın yer: '+routeNames[state.last]+' →</a>':"";
+  return '<section class="hero wrap"><div class="intro"><p class="eyebrow reveal" style="--d:0ms">9. sınıf matematik · 4 haftalık modül</p><h1 class="reveal" style="--d:110ms">Doğadaki örüntülerden <em>cebire.</em></h1><p class="hero-lede reveal" style="--d:220ms">Kozalak, ağaç ve kar kristaliyle deney yap. Örüntüyü say, tabloya dök ve cebirsel kuralı keşfet.</p><div class="actions reveal" style="--d:340ms"><a class="btn btn-lg" href="#hafta-1">Keşfe başla</a></div></div><figure class="scene reveal" style="--d:180ms" aria-label="Etkileşimli model sahnesi. Sürükleyerek döndür."><div class="scene-head"><span>Model sahnesi</span><span class="axis">'+demos[demoMode][2]+'</span></div><div class="stage">'+heroArt(demoMode)+'</div><div class="scene-foot"><figcaption aria-live="polite">'+demos[demoMode][1]+'</figcaption><div class="pills" style="--n:3;--i:'+demoMode+'" role="group" aria-label="Model seç">'+controls+'</div></div></figure></section><section id="rota" class="section wrap"><div class="section-title"><div><h2>Öğrenme rotası</h2><p>Bir hafta seç ve deneyle başla.</p></div><div class="progress"><b class="num">'+done+' / 4</b> hafta tamamlandı<progress aria-label="Tamamlanan haftalar" value="'+done+'" max="4"></progress>'+resume+'</div></div><div class="cards">'+lessons.map((l,i)=>'<a class="card" href="#hafta-'+(i+1)+'"><div class="card-art" style="--tone:'+l.tone+'">'+svg(cardArt[i],l.topic,"0 0 110 60")+'</div><div class="card-body"><small>'+(i+1)+'. hafta'+(state.done.includes(i)?" · Tamamlandı":"")+'</small><h3>'+l.title+'</h3><p>'+l.topic+'</p></div></a>').join("")+'</div><div class="resources"><a href="#fizik">Fizik laboratuvarı</a><a href="#kimya">Kimya laboratuvarı</a><a href="#rubrik">Öz değerlendirme</a></div></section>';
+}
+function quiz(questions,id){
+  const answered=state.answers[id]??[];
+  const score=questions.filter((q,i)=>answered[i]===q[2]).length;
+  const bkt=typeof chemState==="function"?chemState():{skills:{}};
+  const skillLine=[...new Set(questions.map(q=>sharedSkill(id,q).name))].map(name=>{const key=Object.keys(sharedSkillNames).find(k=>sharedSkillNames[k]===name)||id+":"+name;return name+" "+Math.round((bkt.skills[key]??.25)*100)+"%"}).join(" · ");
+  return '<form class="box check" data-quiz="'+id+'"><div class="quiz-head"><h2>'+(id==="fizik"?"Fizik laboratuvarı sınavı":"Hafta değerlendirmesi")+'</h2><span class="quiz-count num" id="answered">'+answered.filter(v=>v!=null).length+' / '+questions.length+' cevaplandı</span></div><progress class="quiz-score" id="score" max="'+questions.length+'" value="'+score+'" aria-label="Doğru cevap sayısı"></progress><div class="question-grid">'+questions.map(([prompt,options,valid,why,kind],i)=>{
+    const previous=state.answers[id]?.[i];
+    return '<fieldset><legend><span class="question-kind">'+(kind??"Temel kavram")+'</span>'+(i+1)+'. '+prompt+'</legend>'+options.map((o,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'" '+(j===previous?"checked":"")+'> '+o+'</label>').join("")+'<p class="feedback" id="feedback-'+i+'" '+(previous!=null&&previous!==valid?"data-wrong":"")+'>'+(previous==null?"":(previous===valid?"Doğru. ":"Tekrar dene. ")+why)+'</p></fieldset>';
+  }).join("")+'</div><div class="result-tools"><button class="btn" type="submit">Cevapları ve çözümleri kontrol et</button><button class="btn secondary" type="button" data-retry>Baştan çöz</button></div><p class="feedback" id="quiz-result" role="status">'+(score?score+" / "+questions.length+" doğru.":"")+'</p></form>';
+}
+function labMarkup(title,unit,min,max,start,more=""){
+  return '<section class="box experiment" aria-label="Etkileşimli deney"><figure class="visual" id="visual"></figure><div><h2>'+title+'</h2><div class="controls">'+more+'<label for="step">'+unit+' <input id="step" type="range" min="'+min+'" max="'+max+'" value="'+start+'"><output id="value" for="step">'+start+'</output></label></div><div id="summary" class="summary" role="status"></div><div id="data"></div></div></section>';
+}
+function page(route,label,title,description,content){
+  return '<article class="lesson wrap" data-route="'+route+'"><p class="eyebrow">'+label+'</p><h1 tabindex="-1">'+title+'</h1><p class="lede">'+description+'</p>'+content+'</article>';
+}
+function arrows(previous,next){
+  return '<nav class="prevnext" aria-label="Ders geçişi"><a class="btn secondary" href="#'+previous+'">Geri</a><a class="btn" href="#'+next+'">İleri</a></nav>';
+}
+function lessonPage(i){
+  const l=lessons[i];
+  const more=[
+    '<label><input type="checkbox" id="right" checked> Sağ spiral</label><label><input type="checkbox" id="left" checked> Sol spiral</label>',
+    '<label for="display">Görünüm</label><select id="display"><option value="tree">Ağaç</option><option value="graph">Karşılaştırma grafiği</option></select>',
+    '<button type="button" class="btn secondary" id="play">Oynat</button>',""
+  ][i];
+  const extras=[
+    '<details><summary>Sıradaki terimi tahmin et</summary><p>İlk yedi terim 1, 1, 2, 3, 5, 8, 13 ise sekizinci terim kaçtır?</p><form id="prediction" class="controls"><label for="guess">Tahminin</label><input id="guess" type="number" required min="1" max="9999"><button class="btn">Kontrol et</button><p id="guess-result" role="status"></p></form></details><details><summary>Cebirsel kural</summary><p>a₁ = a₂ = 1 ve n ≥ 3 için aₙ = aₙ₋₁ + aₙ₋₂.</p></details>',
+    '<p>Doğrusal model her adımda 2 artar. Dallanma modelinde ardışık uç dal sayılarının oranı 2’dir.</p>',
+    '<p>Tanım kümesindeki her adım <strong>n</strong>, <strong>f(n) = 3 · 4ⁿ</strong> kenar sayısıyla eşleşir. Bu deneyde adımlar 0–4 ile sınırlıdır.</p>',
+    '<details><summary>Altın oran denklemi</summary><p>x / 1 = 1 / (x − 1)</p><p>x(x − 1) = 1</p><p>x² − x − 1 = 0</p><p>Pozitif kök x = (1 + √5) / 2 ≈ 1,618.</p></details>'
+  ][i];
+  return page("hafta-"+(i+1),(i+1)+". hafta · "+l.topic,l.title,l.goal,'<section class="box"><h2>Doğadan gözlem</h2><p>'+l.observe+'</p></section>'+labMarkup(l.lab,l.unit,l.min,l.max,l.start,more)+'<section class="box"><h2>Tablodan kurala</h2>'+extras+'</section>'+quiz(l.questions,i)+arrows(i===0?"rota":"hafta-"+i,i===3?"fizik":"hafta-"+(i+2)));
+}
+function table(headers,rows){
+  return '<div class="table-wrap"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join("")+'</tr></thead><tbody>'+rows.map((row,i)=>'<tr class="'+(i===rows.length-1?"active":"")+'">'+row.map(c=>'<td>'+c+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';
+}
+function updateWeek(i){
+  const n=+document.querySelector("#step").value;
+  const values=i===0||i===3?fib(n):ticks(n+1);
+  let art,summary,data;
+  if(i===0){
+    const right=document.querySelector("#right").checked,left=document.querySelector("#left").checked;
+    art=svg('<ellipse cx="210" cy="137" rx="110" ry="110" fill="#123238" stroke="#2f5a63"/>'+spirals(right?5:0,left?8:0),"Kozalak spiral şeması");
+    summary="Örnek kozalak: "+(right?"5 sağ":"sağ gizli")+" · "+(left?"8 sol":"sol gizli");
+    data='<div class="terms">'+values.map((v,j)=>'<span class="term'+(j>=n-3?' recent':"")+'">'+v+'</span>').join("")+'</div><p>Son oran: '+values.at(-1)+' / '+values.at(-2)+' ≈ '+number(values.at(-1)/values.at(-2))+"</p>";
+  } else if(i===1){
+    art=document.querySelector("#display").value==="tree"?svg(tree(n),2**n+" uç dallı ağaç"):chart([{values:values.map(v=>2**v),color:"#2ec4b6"},{values:values.map(v=>2*v+1),color:"#e3a945"}]);
+    summary="2ⁿ = "+2**n+" (turkuaz) · 2n + 1 = "+(2*n+1)+" (kehribar)";
+    data=table(["Adım n","Dal sayısı 2ⁿ","Doğrusal 2n + 1"],values.map(v=>[v,2**v,2*v+1]));
+  } else if(i===2){
+    art=svg(koch(n),"Koch kristali, "+3*4**n+" kenar");
+    summary="f("+n+") = 3 · 4"+["⁰","¹","²","³","⁴"][n]+" = "+3*4**n+" kenar";
+    data=table(["Adım n","Kenar sayısı f(n)","Değişim"],values.map(v=>[v,3*4**v,v?"× 4":"Başlangıç"]));
+  } else {
+    const ratios=values.slice(1).map((v,j)=>v/values[j]);
+    art=chart([{values:ratios,color:"#2ec4b6",start:2}],phi);
+    summary="Son oran ≈ "+number(ratios.at(-1))+" · φ ≈ 1,618";
+    data=table(["Terim","İşlem","Oran"],ratios.map((v,j)=>[j+2,values[j+1]+" / "+values[j],number(v)]));
+  }
+  paint(n,art,summary,data);
+}
+function pop(el){if(!el)return;el.classList.remove("num");void el.offsetWidth;el.classList.add("num");}
+function paint(n,art,summary,data){
+  document.querySelector("#value").textContent=n;pop(document.querySelector("#value"));
+  document.querySelector("#summary").textContent=summary;
+  document.querySelector("#visual").innerHTML=art;
+  document.querySelector("#data").innerHTML=data;
+}
+function physicsPage(){
+  const choices=Object.entries(physics).map(([key,m])=>'<option value="'+key+'">'+m.name+'</option>').join("");
+  return page("fizik","Ek · Fizik","Fizik laboratuvarı","Bir fonksiyonun değişim biçimini değer tablosundan ve grafikten tanı.",labMarkup("Kuralı tablodan tanı","Son adım",2,8,5,'<label for="model">Model</label><select id="model">'+choices+'</select>')+'<section class="box"><h2>Fonksiyon türünü tahmin et</h2><form id="model-quiz" class="controls"><label for="model-type">Grafikteki tür</label><select id="model-type" required><option value="">Seç</option><option>Doğrusal</option><option>İkinci dereceden</option><option>Üstel</option><option>Ters kare</option></select><button class="btn">Kontrol et</button><p id="model-feedback" role="status"></p></form><details><summary>Diğer branşlarda fonksiyonlar</summary><p>Bilgisayar biliminde ikili dallanma 2ⁿ ile, ekonomide sabit oranlı bileşik büyüme P(n) = P₀(1 + r)ⁿ ile modellenebilir.</p><p>Ek alıştırma · 100 birim birikim her adımda %10 artarsa 2. adımda kaç birim olur?</p><details><summary>Çözüm</summary><p>100 · 1,1² = 121 birim.</p></details></details></section>'+quiz(physicsQuiz,"fizik")+arrows("hafta-4","kimya"));
+}
+function updatePhysics(){
+  const model=physics[document.querySelector("#model").value],n=+document.querySelector("#step").value;
+  const start=model.first??0;
+  const values=ticks(n-start+1).map(i=>model.fn(i+start));
+  const change=values.map((v,i)=>i?v-values[i-1]:null);
+  const rows=values.map((v,i)=>[i+start,number(v),i?number(change[i]):"—",i>1?number(change[i]-change[i-1]):"—",i&&values[i-1]?number(v/values[i-1]):"—"]);
+  paint(n,chart([{values,color:"#2ec4b6",start}]),model.rule,table(["Adım","Değer","Fark","2. fark","Oran"],rows));
+}
+function rubric(){
+  const criteria=["Doğadaki örüntüyü gözlemledim ve açıkladım.","Adım–sonuç tablosunu doğru oluşturdum.","Örüntünün cebirsel kuralını yazdım.","Modelin neyi temsil ettiğini yorumladım."];
+  const levels=["Seç","Geliştiriyorum","Yardımla yapabiliyorum","Tek başıma yapabiliyorum","Açıklayabiliyorum"];
+  return page("rubrik","Değerlendirme","Öz değerlendirme","Dört haftanın sonunda her beceri için bir düzey seç.",'<section class="box rubric"><h2>Önerilen rubrik</h2>'+criteria.map((c,i)=>'<label>'+c+'<select data-rubric="'+i+'">'+levels.map((l,j)=>'<option value="'+j+'" '+(state.rubric[i]===j?"selected":"")+'>'+l+'</option>').join("")+'</select></label>').join("")+'<p class="feedback" id="rubric-status" role="status"></p></section>'+arrows("fizik","rota"));
+}
+let timer;
+function routeFrom(hash){
+  const raw=String(hash||"").replace(/^#/,"");
+  let route=raw;
+  try{route=decodeURIComponent(raw);}catch{}
+  return route==="pekistirme"?"pekiştirme":route;
+}
+let currentRoute=null;
+function markMenus(route,week){
+  const home=route===""||route==="giris";
+  document.querySelectorAll(".dock a[href^='#'],.more a[href^='#']").forEach(a=>{
+    const id=routeFrom(a.getAttribute("href"));
+    const active=id===route||(id==="giris"&&home)||(a.hasAttribute("data-week")&&week);
+    if(active)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+  });
+  document.querySelector(".more-btn")?.toggleAttribute("data-active",route==="fizik"||route==="rubrik");
+}
+function render(target){
+  stopModel();
+  clearInterval(timer);timer=undefined;
+  const route=target??routeFrom(location.hash);
+  currentRoute=route;
+  const match=/^hafta-([1-4])$/.exec(route),i=match?Number(match[1])-1:-1;
+  if(i>=0 || route==="fizik" || route==="rubrik"){state.last=route;save();}
+  main.innerHTML=i>=0?lessonPage(i):route==="fizik"?physicsPage():route==="rubrik"?rubric():route==="kimya"?chemistryPage():route==="pekiştirme"?practicePage():home();
+  markMenus(route,i>=0);
+  if(route==="rota") document.querySelector("#rota").scrollIntoView();
+  else {window.scrollTo(0,0);main.querySelector("h1[tabindex]")?.focus({preventScroll:true});}
+  if(route==="kimya"){bindChem();return;}
+  if(route==="pekiştirme"){bindPractice();return;}
+  if(i>=0){
+    const update=()=>updateWeek(i);
+    document.querySelector("#step").addEventListener("input",update);
+    ["right","left","display"].forEach(id=>document.getElementById(id)?.addEventListener("change",update));
+    update();
+  }
+  if(route==="fizik"){
+    document.querySelector("#step").addEventListener("input",updatePhysics);
+    document.querySelector("#model").addEventListener("change",()=>{
+      document.querySelector("#model-type").value="";
+      document.querySelector("#model-feedback").textContent="";
+      updatePhysics();
+    });
+    updatePhysics();
+  }
+  const stage=main.querySelector(".stage");
+  if(stage)mountModel(stage,demoMode);
+}
+main.addEventListener("click",event=>{
+  const button=event.target.closest("button");
+  if(!button)return;
+  if(button.dataset.demo!==undefined){drawDemo(Number(button.dataset.demo));return;}
+  if(button.hasAttribute("data-retry")){
+    const form=button.closest("form");
+    delete state.answers[form.dataset.quiz];
+    save();
+    const position=window.scrollY;
+    render();
+    window.scrollTo(0,position);
+    main.querySelector(".check input")?.focus({preventScroll:true});
+    return;
+  }
+  if(button.id==="play"){
+    if(timer){clearInterval(timer);timer=undefined;button.textContent="Oynat";return;}
+    const step=document.querySelector("#step");
+    if(+step.value===+step.max){step.value=step.min;updateWeek(2);}
+    button.textContent="Duraklat";
+    timer=setInterval(()=>{
+      step.value=+step.value+1;updateWeek(2);
+      if(+step.value===+step.max){clearInterval(timer);timer=undefined;button.textContent="Oynat";}
+    },700);
+  }
+});
+main.addEventListener("change",event=>{
+  const control=event.target;
+  if(control.matches?.('.check input[type="radio"]')){
+    const form=control.closest("form[data-quiz]");
+    if(!form)return;
+    const count=form.querySelectorAll('input:checked').length;
+    const total=form.querySelectorAll("fieldset").length;
+    form.querySelector("#answered").textContent=count+" / "+total+" cevaplandı";pop(form.querySelector("#answered"));
+    return;
+  }
+  if(control.dataset.rubric!==undefined){
+    state.rubric[control.dataset.rubric]=+control.value;save();
+    document.querySelector("#rubric-status").textContent="Öz değerlendirme kaydedildi.";
+  }
+});
+main.addEventListener("submit",event=>{
+  event.preventDefault();
+  const form=event.target;
+  if(form.id==="prediction"){
+    document.querySelector("#guess-result").textContent=+document.querySelector("#guess").value===21?"Doğru. 8 + 13 = 21.":"Son iki terim olan 8 ve 13’ü topla.";
+    return;
+  }
+  if(form.id==="model-quiz"){
+    const m=physics[document.querySelector("#model").value];
+    document.querySelector("#model-feedback").textContent=(document.querySelector("#model-type").value===m.type?"Doğru. ":"Model türü: "+m.type+". ")+m.why;
+    return;
+  }
+  const id=form.dataset.quiz==="fizik"?"fizik":+form.dataset.quiz;
+  const questions=id==="fizik"?physicsQuiz:lessons[id].questions;
+  const data=new FormData(form);
+  const replies=questions.map((_,i)=>{
+    const value=data.get("q"+i);
+    return value===null?null:Number(value);
+  });
+  const score=replies.filter((answer,i)=>answer===questions[i][2]).length;
+  const answered=replies.filter(answer=>answer!==null).length;
+  const allCorrect=score===questions.length;
+  questions.forEach((q,i)=>{
+    const correct=replies[i]===q[2],node=document.querySelector("#feedback-"+i);
+    node.toggleAttribute("data-wrong",!correct&&replies[i]!==null);
+    node.textContent=replies[i]===null?"Cevap bekleniyor.":(correct?"Doğru. ":"Çözüm · ")+q[3];
+  });
+  state.answers[id]=replies;
+  recordBkt(id,questions,replies);
+  if(allCorrect&&!state.done.includes(id))state.done.push(id);
+  save();
+  document.querySelector("#score").value=score;
+  pop(document.querySelector("#quiz-result"));document.querySelector("#quiz-result").textContent=score+" / "+questions.length+" doğru. "+(allCorrect?"Bölüm tamamlandı.":answered<questions.length?(questions.length-answered)+" soru boş.":"Çözümleri inceleyip tekrar deneyebilirsin.");
+});
+function transitionToSection(target){
+  document.documentElement.classList.remove("is-first");
+  closeMore();
+  render(target);
+  main.classList.remove("enter");
+  if(!motionOff()){void main.offsetWidth;main.classList.add("enter");}
+}
+function go(route){
+  try{history.pushState(null,"","#"+route);}catch{}
+  transitionToSection(route);
+}
+document.addEventListener("click",event=>{
+  if(event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  const link=event.target.closest?.("a[href^='#']");
+  if(!link)return;
+  const route=routeFrom(link.getAttribute("href"));
+  if(route==="main")return;
+  event.preventDefault();
+  go(route);
+});
+const syncFromAddress=()=>{if(routeFrom(location.hash)!==currentRoute)transitionToSection();};
+window.addEventListener("hashchange",syncFromAddress);
+window.addEventListener("popstate",syncFromAddress);
+main.addEventListener("animationend",event=>{if(event.target===main)main.classList.remove("enter");});
+
+main.addEventListener("pointermove",event=>{
+  const card=event.target.closest?.(".card");
+  if(!card||event.pointerType!=="mouse"||motionOff())return;
+  const r=card.getBoundingClientRect(),x=(event.clientX-r.left)/r.width-.5,y=(event.clientY-r.top)/r.height-.5;
+  card.style.setProperty("--rx",(-y*8).toFixed(2)+"deg");card.style.setProperty("--ry",(x*10).toFixed(2)+"deg");
+});
+main.addEventListener("pointerout",event=>{
+  const card=event.target.closest?.(".card");
+  if(card&&!card.contains(event.relatedTarget)){card.style.removeProperty("--rx");card.style.removeProperty("--ry");}
+});
+
+function syncMotion(){
+  document.documentElement.classList.toggle("motion-off",motionOff());
+  const icon=motionOff()
+    ?'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>'
+    :'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
+  document.querySelectorAll("[data-motion]").forEach(button=>{
+    button.disabled=reduced.matches;
+    button.setAttribute("aria-pressed",String(motionOff()));
+    button.innerHTML=icon+'<span>'+(reduced.matches?"Hareket sistem ayarıyla kapalı":motionPaused?"Hareketi başlat":"Hareketi durdur")+'</span>';
+  });
+  if(!motionOff())wakeModel();
+}
+document.querySelectorAll("[data-motion]").forEach(button=>button.addEventListener("click",()=>{
+  motionPaused=!motionPaused;
+  try{localStorage.setItem(MOTION_KEY,motionPaused?"off":"on");}catch{}
+  syncMotion();
+}));
+reduced.addEventListener?.("change",syncMotion);
+
+const moreButton=document.querySelector(".more-btn"),morePanel=document.querySelector("#more");
+function closeMore(){if(!morePanel.hidden){morePanel.hidden=true;moreButton.setAttribute("aria-expanded","false");}}
+moreButton.addEventListener("click",()=>{
+  const open=morePanel.hidden;
+  morePanel.hidden=!open;
+  moreButton.setAttribute("aria-expanded",String(open));
+  if(open)morePanel.querySelector("a")?.focus();
+});
+morePanel.addEventListener("click",event=>{if(event.target.closest("a"))closeMore();});
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&!morePanel.hidden){closeMore();moreButton.focus();}});
+document.addEventListener("pointerdown",event=>{if(!morePanel.hidden&&!morePanel.contains(event.target)&&!moreButton.contains(event.target))closeMore();});
+
+const sharedSkillNames={"0:Hesaplama":"Hesaplama","0:Temel kavram":"Örüntü kavramı","1:Hesaplama":"Model hesaplama","1:Oran":"Oran","2:Geometri":"Geometri","2:Çevre":"Çevre","3:Cebir":"Cebir ve denklem","fizik:Düzgün hareket":"Düzgün hareket","fizik:Fark tablosu":"Fark tablosu","fizik:Hooke yasası":"Hooke yasası","fizik:Ohm yasası":"Ohm yasası","fizik:Üstel azalma":"Üstel azalma","fizik:Ters kare":"Ters kare"};
+function sharedSkill(id,q){const key=id+":"+(q[4]||"Temel kavram");return {key,name:sharedSkillNames[key]||q[4]||"Temel kavram"}}
+function recordBkt(id,questions,replies){const d=chemState();questions.forEach((q,i)=>{if(replies[i]===null)return;const sk=sharedSkill(id,q),correct=replies[i]===q[2];d.skills[sk.key]=bktStep(d.skills[sk.key]??.25,correct);if(!correct)d.mistakes[sk.key]=q[4]||"Temel kavram";else delete d.mistakes[sk.key]});d.lastBank=id;chemSave(d)}
+
+const chemistrySkills={mol:{name:"Mol kütlesi ve denklem",why:"Mol kütlesiyle mol miktarını ilişkilendirmek için."},volume:{name:"mL–L dönüşümü",why:"Hacmi litreye çevirme becerisini pekiştirmek için."},dilution:{name:"Derişim ve seyreltme",why:"Derişimi ve c₁V₁ = c₂V₂ ilişkisini pekiştirmek için."},kelvin:{name:"Celsius–Kelvin dönüşümü",why:"Sıcaklık birimlerini gaz yasasında doğru kullanmak için."},inverse:{name:"Ters orantı",why:"Boyle deneyindeki ters orantıyı anlamak için."},ratio:{name:"Denklem katsayısı ve mol oranı",why:"Denklem katsayılarından mol oranı okumak için."}};
+const chemQ=[
+ {p:"18 g su, M = 18 g/mol ise kaç mol su vardır?",o:["0,1 mol","1 mol","18 mol"],a:1,s:"mol",e:"mol kütlesi",w:"n = m / M = 18 / 18 = 1 mol."},
+ {p:"36 g su, M = 18 g/mol ise tanecik sayısı yaklaşık kaçtır?",o:["1,20 × 10²⁴","2,00 × 10²³","6,02 × 10²³"],a:2,s:"mol",e:"mol kütlesi",w:"n = 2 mol ve N = 2 · Nₐ = 1,204 × 10²⁴."},
+ {p:"500 mL kaç litredir?",o:["0,05 L","0,5 L","5 L"],a:1,s:"volume",e:"mL–L dönüşümü",w:"1000 mL = 1 L; 500 mL = 0,5 L."},
+ {p:"0,25 mol çözünen 500 mL çözeltide kaç mol/L'dir?",o:["0,125 M","0,50 M","2,00 M"],a:1,s:"volume",e:"mL–L dönüşümü",w:"Önce 500 mL = 0,5 L; c = 0,25 / 0,5 = 0,50 M."},
+ {p:"0,25 mol çözünen 1 L'ye seyreltilirse derişim kaç olur?",o:["0,25 M","0,50 M","1,25 M"],a:0,s:"dilution",e:"seyreltme",w:"Su eklenince çözünen molü 0,25 kalır; c = 0,25 / 1 = 0,25 M."},
+ {p:"27 °C kaç Kelvin'dir?",o:["246 K","273 K","300 K"],a:2,s:"kelvin",e:"Celsius–Kelvin dönüşümü",w:"T(K) = T(°C) + 273; 27 + 273 = 300 K."},
+ {p:"Boyle deneyinde hacim iki katına çıkarsa, T ve n sabitken basınç ne olur?",o:["İki katına çıkar","Yarıya iner","Değişmez"],a:1,s:"inverse",e:"ters orantı",w:"P·V sabit olduğundan V iki katına çıkarsa P yarıya iner."},
+ {p:"2H₂ + O₂ → 2H₂O denkleminde 4 mol H₂ için kaç mol O₂ gerekir?",o:["1 mol","2 mol","4 mol"],a:1,s:"ratio",e:"denklem katsayısı",w:"Katsayı oranı H₂:O₂ = 2:1; 4 mol H₂ için 2 mol O₂."},
+ {p:"2H₂ + O₂ → 2H₂O denkleminde toplam H atomu kaçtır?",o:["2","4","6"],a:1,s:"ratio",e:"denklem katsayısı",w:"2 H₂ molekülü 4 H atomu içerir; ürün tarafında da 4 H vardır."},
+ {p:"0,75 L çözelti 250 mL'ye yoğunlaştırılırken çözünen molü sabit kalırsa derişim nasıl değişir?",o:["Üçte bire iner","Üç katına çıkar","Değişmez"],a:1,s:"dilution",e:"seyreltme",w:"Hacim üçte bire indiği için c üç katına çıkar; c₁V₁ = c₂V₂."},
+ {p:"Charles deneyinde P ve n sabitken Kelvin sıcaklığı iki katına çıkarsa hacim ne olur?",o:["Yarıya iner","İki katına çıkar","Değişmez"],a:1,s:"kelvin",e:"gaz yasası",w:"V/T sabittir; Kelvin sıcaklığı iki katına çıkınca V de iki katına çıkar."},
+ {p:"2H₂ + O₂ → 2H₂O denklemindeki H₂:O₂:H₂O mol oranı nedir?",o:["1:1:1","2:1:2","2:2:1"],a:1,s:"ratio",e:"denklem katsayısı",w:"Katsayılar doğrudan 2:1:2 mol oranını verir."}
+];
+function chemState(){const d=state.chem||{skills:{},last:[],mistakes:{},answers:[]};d.skills=d.skills||{};d.last=Array.isArray(d.last)?d.last:[];d.mistakes=d.mistakes||{};d.answers=Array.isArray(d.answers)?d.answers:[];Object.keys(chemistrySkills).forEach(k=>{if(typeof d.skills[k]!=="number")d.skills[k]=.25});return d}
+function chemSave(d){state.chem=d;save()}
+function chemNum(v){return Number(String(v).replace(",","."))}
+function chemGraph(type,x){let pts="",max=type==="mol"?5:1;for(let i=0;i<6;i++){const y=type==="mol"?i*.25*x:(type==="inverse"?1/(i+1):i/5*x);pts+=(53+i*67)+","+(190-y/max*140)+" ";}return svg('<path d="M53 40V190H388" stroke="#6f9a9f" fill="none"/><polyline fill="none" stroke="#2ec4b6" stroke-width="3" points="'+pts+'"/>',"Kimya deney grafiği")}
+function chemistryPage(){const d=chemState();const q=chemQ.find(x=>!d.last.includes(chemQ.indexOf(x))&&(!d.mistakes[x.s]||x.e===d.mistakes[x.s]))||chemQ[d.last.at(-1)===0?1:0];const idx=chemQ.indexOf(q);return page("kimya","Ek · Kimya","Kimya Laboratuvarı","Tahmin et → değerleri değiştir → modeli ve grafiği incele → denklemi yorumla → soru çöz.",
+ '<section class="box"><h2>Deney seç</h2><div class="chipline">'+["mol","volume","dilution","kelvin","inverse","ratio"].map(k=>'<button type="button" class="btn secondary" data-chem-exp="'+k+'">'+chemistrySkills[k].name+'</button>').join("")+'</div></section>'+chemExperiment("mol")+chemExperiment("volume")+chemExperiment("gas")+chemExperiment("ratio")+
+ '<section class="box check" id="chem-quiz"><div class="quiz-head"><h2>Uyarlanabilir soru</h2><span class="quiz-count">Beceri: '+chemistrySkills[q.s].name+'</span></div><fieldset><legend><span class="question-kind">'+chemistrySkills[q.s].name+'</span>'+q.p+'</legend>'+q.o.map((o,j)=>'<label><input type="radio" name="cq" value="'+j+'"> '+o+'</label>').join("")+'</fieldset><button class="btn" type="button" id="chem-answer" data-q="'+idx+'">Cevabı kontrol et</button><p id="chem-feedback" class="feedback" role="status"></p></section>'+arrows("fizik","rubrik"));}
+function chemExperiment(k){if(k==="mol")return '<section class="box experiment lab-form"><h2>1. Mol hesaplamaları</h2><p>Tahmin et: kütle artınca mol ve tanecik sayısı nasıl değişir?</p><label>Madde <select id="chem-sub"><option value="H2O">Su · 18 g/mol</option><option value="CO2">CO₂ · 44 g/mol</option><option value="NaCl">NaCl · 58,5 g/mol</option></select></label><label>Kütle (g) <input id="chem-mass" type="number" value="18" min="0.01" step="any"></label><div id="chem-mol-out" class="summary"></div><div id="chem-mol-graph" class="visual-lite"></div></section>';
+ if(k==="volume")return '<section class="box experiment lab-form"><h2>2. Derişim ve seyreltme</h2><p>Değerleri değiştir: mL veya L gir; hesapta kullanılan litreyi gör.</p><label>Çözünen (mol) <input id="chem-n" type="number" value="0.25" min="0" step="any"></label><label>Hacim <input id="chem-vol" type="number" value="500" min="0.01" step="any"></label><label>Birim <select id="chem-unit"><option>mL</option><option>L</option></select></label><div id="chem-conc-out" class="summary"></div><input id="chem-dilute" aria-label="Seyreltme hacmi (mL)" type="range" min="250" max="1500" value="500"><div id="chem-dilute-out"></div></section>';
+ if(k==="gas")return '<section class="box experiment lab-form"><h2>3. Gaz yasaları</h2><p>İdeal gaz: P·V = n·R·T. R = 0,082 L·atm/(mol·K); deneyde sabit değişkenleri görünür tut.</p><label>Deney <select id="gas-mode"><option value="boyle">Boyle: T ve n sabit</option><option value="charles">Charles: P ve n sabit</option></select></label><input id="gas-value" aria-label="Deney değeri" type="range" min="1" max="8" value="4"><div id="gas-out" class="summary"></div><div id="gas-graph" class="visual-lite"></div></section>';
+ return '<section class="box experiment lab-form"><h2>4. Kimyasal denklemler ve mol oranları</h2><p>2H₂ + O₂ → 2H₂O. Katsayıları değiştir; alt indisler sabit kalır.</p><label>H₂ katsayısı <input id="coef-h" type="number" value="2" min="1" max="9"></label><label>O₂ katsayısı <input id="coef-o" type="number" value="1" min="1" max="9"></label><label>H₂O katsayısı <input id="coef-w" type="number" value="2" min="1" max="9"></label><div id="chem-eq-out" class="summary"></div></section>'}
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pickOne=a=>a[rnd(0,a.length-1)];
+const sup=n=>String(n).replace(/\d/g,c=>"⁰¹²³⁴⁵⁶⁷⁸⁹"[c]);
+const pct=v=>Math.round((v??.25)*100);
+function mcq(p,ans,wrongs,w,unit=""){
+  const f=v=>number(v,3)+unit,o=[f(ans)];
+  for(const v of [...wrongs,ans+1,ans*2,ans+2,ans*3])if(o.length<4&&Number.isFinite(v)&&v>=0&&!o.includes(f(v)))o.push(f(v));
+  for(let i=o.length-1;i>0;i--){const j=rnd(0,i);[o[i],o[j]]=[o[j],o[i]];}
+  return {p,o,a:o.indexOf(f(ans)),w};
+}
+const genTopics=[
+  {key:"0:Fibonacci",rel:"0:",name:"Fibonacci dizisi",branch:"Matematik",make(){
+    const n=rnd(4,12),f=fib(n+2),a=f[n-1],b=f[n],c=f[n+1];
+    return Math.random()<.5
+      ?mcq("Fibonacci dizisinde ardışık iki terim "+a+" ve "+b+". Sonraki terim kaçtır?",c,[b+1,2*b,c+a],a+" + "+b+" = "+c+". Her terim önceki iki terimin toplamıdır.")
+      :mcq("Fibonacci dizisinde "+a+", □, "+c+" ardışık terimler. Boş kutuya hangi sayı gelir?",b,[c+a,b+1,c-1],"Ortadaki terim, sonrakinden öncekini çıkararak bulunur: "+c+" − "+a+" = "+b+".");}},
+  {key:"1:Üstel büyüme",rel:"1:",name:"Üstel büyüme (2ⁿ)",branch:"Matematik",make(){
+    const k=rnd(1,5),n=rnd(2,6);
+    return mcq("Bir ağaç modeli 0. adımda "+k+" uç dalla başlıyor; her adımda her uç ikiye ayrılıyor. "+n+". adımda kaç uç dal olur?",k*2**n,[k*2*n,k+2*n,k*2**(n-1)],k+" · 2"+sup(n)+" = "+k*2**n+". Her adım sayıyı 2 ile çarpar.");}},
+  {key:"1:Doğrusal model",rel:"1:",name:"Doğrusal model",branch:"Matematik",make(){
+    const a=rnd(1,9),d=rnd(2,6),n=rnd(5,12);
+    return mcq("Değerler n = 0'dan başlayarak "+[0,1,2,3].map(i=>a+d*i).join(", ")+" diye gidiyor. n = "+n+" için değer kaçtır?",a+d*n,[a*d*n,a+d*(n-1),d*n],"Başlangıç "+a+", her adımda +"+d+": "+a+" + "+d+" · "+n+" = "+(a+d*n)+".");}},
+  {key:"2:Koch kar kristali",rel:"2:",name:"Koch kar kristali",branch:"Matematik",make(){
+    if(Math.random()<.5){const n=rnd(1,5);return mcq("Koch kar kristalinin "+n+". adımında kaç kenar vardır?",3*4**n,[3*4**(n-1),4*3**n,3+4*n],"f(n) = 3 · 4ⁿ → 3 · 4"+sup(n)+" = "+3*4**n+".");}
+    const n=rnd(1,3),L=3**rnd(n,4);
+    return mcq("Başlangıç üçgeninin bir kenarı "+L+" birim. "+n+". adımda tek bir kenar kaç birimdir?",L/3**n,[L/3**(n-1),L/(3*n),L/4**n],"Her adımda kenar üçte birine iner: "+L+" / 3"+sup(n)+" = "+number(L/3**n,3)+".");}},
+  {key:"3:Altın oran",rel:"3:",name:"Altın oran",branch:"Matematik",make(){
+    const n=rnd(6,14),f=fib(n),a=f[n-2],b=f[n-1],r=+(b/a).toFixed(3);
+    return mcq(b+" / "+a+" oranı yaklaşık kaçtır?",r,[+(a/b).toFixed(3),+(r+.1).toFixed(3),2],b+" ÷ "+a+" ≈ "+number(r,3)+". Ardışık Fibonacci oranları φ ≈ 1,618'e yaklaşır.");}},
+  {key:"fizik:Düzgün hareket",name:"Düzgün hareket",branch:"Fizik",make(){
+    const x0=rnd(0,20),v=rnd(2,15),t=rnd(2,9);
+    return mcq("x(t) = "+x0+" + "+v+"t modelinde t = "+t+" s iken konum kaç metredir?",x0+v*t,[v*t,x0*t+v,x0+v+t],"x = "+x0+" + "+v+" · "+t+" = "+(x0+v*t)+" m."," m");}},
+  {key:"fizik:Serbest düşme",name:"Serbest düşme",branch:"Fizik",make(){
+    const t=rnd(1,6);
+    return mcq("h(t) = 5t² modelinde "+t+" saniyede kaç metre düşülür?",5*t*t,[10*t,5*t,25*t],"h = 5 · "+t+"² = "+5*t*t+" m."," m");}},
+  {key:"fizik:Ohm yasası",name:"Ohm yasası",branch:"Fizik",make(){
+    const r=rnd(2,12),i=rnd(1,6);
+    return mcq("Direnç "+r+" Ω, gerilim "+r*i+" V. Akım kaç amperdir?",i,[r*r*i,r*i+r,i*2],"I = V / R = "+r*i+" / "+r+" = "+i+" A."," A");}},
+  {key:"fizik:Üstel azalma",name:"Üstel azalma",branch:"Fizik",make(){
+    const N=pickOne([32,64,128,256]),n=rnd(1,4);
+    return mcq("Başlangıçta "+N+" çekirdek var; her yarılanma süresinde yarısı bozunuyor. "+n+" yarılanma sonra kaç çekirdek kalır?",N/2**n,[N/(2*n),N-2*n,N/2**(n+1)],N+" · (½)"+sup(n)+" = "+N/2**n+".");}},
+  {key:"mol",name:"Mol hesabı",branch:"Kimya",make(){
+    const [nm,M]=pickOne([["su (H₂O)",18],["CO₂",44],["NaCl",58.5],["CH₄",16]]),n=pickOne([.5,1,2,3,4]),m=M*n;
+    return mcq(number(m)+" g "+nm+" kaç moldür? (M = "+number(M)+" g/mol)",n,[n*2,n/2,n+1],"n = m / M = "+number(m)+" / "+number(M)+" = "+number(n)+" mol."," mol");}},
+  {key:"volume",name:"mL–L ve derişim",branch:"Kimya",make(){
+    const mL=pickOne([100,200,250,400,500]),n=pickOne([.1,.2,.25,.5]),c=n/(mL/1000);
+    return mcq(number(n)+" mol çözünen "+mL+" mL çözeltide. Derişim kaç mol/L'dir?",c,[n/mL,n*mL/1000,c*10],"Önce "+mL+" mL = "+number(mL/1000)+" L. c = "+number(n)+" / "+number(mL/1000)+" = "+number(c)+" M."," M");}},
+  {key:"dilution",name:"Seyreltme",branch:"Kimya",make(){
+    const c1=pickOne([.5,1,2]),V1=pickOne([100,200,250]),k=pickOne([2,4,5]),V2=V1*k;
+    return mcq(number(c1)+" M, "+V1+" mL çözelti suyla "+V2+" mL'ye seyreltiliyor. Yeni derişim kaç M?",c1/k,[c1*k,c1,c1/(k+1)],"c₁V₁ = c₂V₂ → c₂ = "+number(c1)+" · "+V1+" / "+V2+" = "+number(c1/k)+" M."," M");}},
+  {key:"kelvin",name:"Celsius–Kelvin",branch:"Kimya",make(){
+    const C=rnd(-40,120);
+    return mcq(C+" °C kaç Kelvin'dir?",C+273,[C+100,273-C,C+237],"T(K) = °C + 273 = "+(C+273)+" K."," K");}},
+  {key:"inverse",name:"Boyle (ters orantı)",branch:"Kimya",make(){
+    const P=rnd(1,4),V=pickOne([2,4,6,8]),k=pickOne([2,4]);
+    return mcq("T ve n sabit. "+P+" atm basınçta gazın hacmi "+V+" L. Hacim "+V*k+" L olursa basınç kaç atm olur?",P/k,[P*k,P,P+k],"P₁V₁ = P₂V₂ → P₂ = "+P+" · "+V+" / "+V*k+" = "+number(P/k,3)+" atm."," atm");}},
+  {key:"ratio",name:"Mol oranı",branch:"Kimya",make(){
+    const h=pickOne([2,4,6,8,10]);
+    return mcq("2H₂ + O₂ → 2H₂O denkleminde "+h+" mol H₂ tamamen tepkimeye girerse kaç mol O₂ gerekir?",h/2,[h,h*2,h/2+1],"Katsayı oranı H₂ : O₂ = 2 : 1. "+h+" / 2 = "+h/2+" mol O₂."," mol");}}
+];
+function mastery(d,t){
+  if(typeof d.skills[t.key]==="number")return d.skills[t.key];
+  let v=.25;for(const k in d.skills)if(k.startsWith(t.rel??t.key)&&!genTopics.some(g=>g.key===k))v=Math.min(v,d.skills[k]);
+  return v;
+}
+function bktStep(old,correct){const slip=.1,guess=.2;const post=correct?old*(1-slip)/(old*(1-slip)+(1-old)*guess):old*slip/(old*slip+(1-old)*(1-guess));return post+(1-post)*.12;}
+let genCurrent=null;
+function nextGenQuestion(d){
+  const pool=genTopics.filter(t=>d.practiceMode!=="matematik"||t.branch==="Matematik");
+  const focus=pool.find(t=>t.key===d.genFocus&&mastery(d,t)<.8);
+  let topic=focus,why;
+  if(focus)why="Son yanlışın <strong>"+focus.name+"</strong> konusundaydı. Bu konu %80'e çıkana kadar buradan yeni soru üretilir (şu an %"+pct(mastery(d,focus))+").";
+  else{
+    const others=pool.filter(t=>t.key!==d.genLast||pool.length===1),low=Math.min(...others.map(t=>mastery(d,t)));
+    topic=pickOne(others.filter(t=>mastery(d,t)<=low+.001));
+    why="En zayıf konun: <strong>"+topic.name+"</strong> (%"+pct(low)+").";
+  }
+  return {topic,why,...topic.make()};
+}
+function skillChips(d,pool){
+  return '<div class="chipline" aria-label="Konu durumu">'+pool.slice().sort((a,b)=>mastery(d,a)-mastery(d,b)).map(t=>'<span data-lv="'+(mastery(d,t)<.4?"low":mastery(d,t)<.8?"mid":"high")+'"><b class="num">%'+pct(mastery(d,t))+'</b> '+t.name+'</span>').join("")+'</div>';
+}
+function practiceBody(){
+  const d=chemState(),q=genCurrent=nextGenQuestion(d);
+  const pool=genTopics.filter(t=>d.practiceMode!=="matematik"||t.branch==="Matematik");
+  return '<div class="quiz-head"><h2>Yeni soru</h2><span class="quiz-count num">'+(d.genCount||0)+' çözüldü</span></div><fieldset><legend><span class="question-kind" data-branch="'+q.topic.branch+'">'+q.topic.branch+' · '+q.topic.name+'</span>'+q.p+'</legend>'+q.o.map((o,j)=>'<label><input type="radio" name="pq" value="'+j+'"> '+o+'</label>').join("")+'</fieldset><button type="button" class="btn" id="practice-answer">Cevabı kontrol et</button><p id="practice-feedback" class="feedback" role="status"></p><p class="quiz-note">Konular:</p>'+skillChips(d,pool);
+}
+function practicePage(){
+  const math=chemState().practiceMode==="matematik";
+  return page("pekiştirme","Tekrar","Pekiştirme Quiz’i","Yanlış yaptığın konulardan yeni sorular.",
+    '<div class="pills" role="tablist" aria-label="Quiz türü" style="--n:2;--i:'+(math?1:0)+'"><button type="button" role="tab" data-pmode="karma" aria-selected="'+!math+'">Karma</button><button type="button" role="tab" data-pmode="matematik" aria-selected="'+math+'">Sadece matematik</button></div><section class="box check" id="practice-quiz" role="tabpanel">'+practiceBody()+'</section>'+arrows("kimya","rubrik"));
+}
+function refreshPractice(){const box=document.querySelector("#practice-quiz");if(box){box.innerHTML=practiceBody();bindPractice();box.querySelector("input")?.focus({preventScroll:true});}}
+function bindPractice(){
+  document.querySelectorAll("[data-pmode]").forEach(tab=>tab.onclick=()=>{
+    const d=chemState();d.practiceMode=tab.dataset.pmode;chemSave(d);
+    const tabs=tab.parentElement;tabs.style.setProperty("--i",tab.dataset.pmode==="matematik"?1:0);
+    tabs.querySelectorAll("[data-pmode]").forEach(t=>t.setAttribute("aria-selected",String(t===tab)));
+    refreshPractice();
+  });
+  const b=document.querySelector("#practice-answer");
+  b?.addEventListener("click",()=>{
+    if(b.dataset.next){refreshPractice();return;}
+    const pick=document.querySelector("input[name=pq]:checked"),fb=document.querySelector("#practice-feedback");
+    if(!pick){fb.textContent="Bir seçenek seç.";return}
+    const q=genCurrent,t=q.topic,correct=+pick.value===q.a,d=chemState();
+    d.skills[t.key]=bktStep(mastery(d,t),correct);
+    if(correct){delete d.mistakes[t.key];if(d.genFocus===t.key&&d.skills[t.key]>=.8)delete d.genFocus;}
+    else{d.mistakes[t.key]=t.name;d.genFocus=t.key;}
+    d.genLast=t.key;d.genCount=(d.genCount||0)+1;chemSave(d);
+    document.querySelectorAll("input[name=pq]").forEach((r,j)=>{r.disabled=true;if(j===q.a)r.parentElement.dataset.mark="right";else if(r===pick)r.parentElement.dataset.mark="wrong";});
+    fb.toggleAttribute("data-wrong",!correct);
+    fb.textContent=(correct?"Doğru. ":"Doğru cevap: "+q.o[q.a]+". ")+q.w+" · "+t.name+": %"+pct(d.skills[t.key]);
+    b.textContent="Sonraki soru →";b.dataset.next="1";b.focus();
+  });
+}
+function bindChem(){const d=chemState();const upd=()=>{const M={H2O:18,CO2:44,NaCl:58.5}[document.querySelector("#chem-sub")?.value||"H2O"],m=chemNum(document.querySelector("#chem-mass")?.value||18);if(!(m>0)){document.querySelector("#chem-mol-out").textContent="Kütle pozitif olmalı.";return}const n=m/M;document.querySelector("#chem-mol-out").textContent="M = "+M+" g/mol · n = m/M = "+number(n)+" mol · N = "+number(n*6.022e23,2)+" tanecik";document.querySelector("#chem-mol-graph").innerHTML=chemGraph("mol",n)};["#chem-sub","#chem-mass"].forEach(s=>document.querySelector(s)?.addEventListener("input",upd));upd();const c=()=>{const n=chemNum(document.querySelector("#chem-n").value),v=chemNum(document.querySelector("#chem-vol").value),L=document.querySelector("#chem-unit").value==="mL"?v/1000:v;if(!(n>=0&&L>0)){document.querySelector("#chem-conc-out").textContent="Mol ve hacim geçerli olmalı.";return}document.querySelector("#chem-conc-out").textContent="Hesaplanan hacim = "+number(L)+" L · c = n/V = "+number(n/L)+" mol/L";};["#chem-n","#chem-vol","#chem-unit"].forEach(s=>document.querySelector(s)?.addEventListener("input",c));c();document.querySelector("#chem-dilute")?.addEventListener("input",e=>{const L=+e.target.value/1000,n=.25;document.querySelector("#chem-dilute-out").textContent="Kap hacmi: "+number(L)+" L · su eklenince n = 0,25 mol sabit · c = "+number(n/L)+" mol/L · c₁V₁ = c₂V₂"});document.querySelector("#chem-dilute")?.dispatchEvent(new Event("input"));
+ const g=()=>{const x=+document.querySelector("#gas-value").value,mode=document.querySelector("#gas-mode").value;document.querySelector("#gas-out").textContent=mode==="boyle"?"Boyle · T = 300 K, n = 1 mol sabit · V = "+x+" L · P = "+number(.082*300/x)+" atm · P·V sabit": "Charles · P = 1 atm, n = 1 mol sabit · T = "+(x*50)+" K · V = "+number(.082*x*50)+" L · T(K) = °C + 273";document.querySelector("#gas-graph").innerHTML=chemGraph(mode==="boyle"?"inverse":"mol",x)};["#gas-value","#gas-mode"].forEach(s=>document.querySelector(s)?.addEventListener("input",g));g();const eq=()=>{const h=+document.querySelector("#coef-h").value,o=+document.querySelector("#coef-o").value,w=+document.querySelector("#coef-w").value;document.querySelector("#chem-eq-out").textContent=h+"H₂ + "+o+"O₂ → "+w+"H₂O · atomlar: H "+(2*h)+" → "+(2*w)+", O "+(2*o)+" → "+w+" · mol oranı "+h+":"+o+":"+w};["#coef-h","#coef-o","#coef-w"].forEach(s=>document.querySelector(s)?.addEventListener("input",eq));eq();document.querySelector("#chem-answer")?.addEventListener("click",()=>{const q=chemQ[+document.querySelector("#chem-answer").dataset.q],pick=document.querySelector("input[name=cq]:checked"),fb=document.querySelector("#chem-feedback");if(!pick){fb.textContent="Bir seçenek seç.";return}const correct=+pick.value===q.a,old=d.skills[q.s],guess=old;const slip=.1,guessP=.2;let post=correct?old*(1-slip)/(old*(1-slip)+(1-old)*guessP):old*slip/(old*slip+(1-old)*(1-guessP));d.skills[q.s]=post+(1-post)*.12;d.last.push(chemQ.indexOf(q));d.last=d.last.slice(-4);if(!correct)d.mistakes[q.s]=q.e;else delete d.mistakes[q.s];d.answers.push({q:chemQ.indexOf(q),correct,at:Date.now()});chemSave(d);fb.textContent=correct?"Doğru. "+q.w:"Hatan: "+q.e+". Düzeltme: "+q.w+" Benzer bir soru çözmek için tekrar kontrol et.";setTimeout(()=>render("kimya"),450)})}
+syncMotion();
+if(!motionOff())document.documentElement.classList.add("is-first");
+render();
+</script>
+</html>
